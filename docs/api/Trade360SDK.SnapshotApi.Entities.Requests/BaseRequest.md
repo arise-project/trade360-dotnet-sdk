@@ -11,8 +11,6 @@ public class BaseRequest
 
 **Component family:** [`BaseRequest`](../../families/BaseRequest-2.md)
 
-**Family contract** ([BaseRequest family](../../families/BaseRequest-2.md)): `BaseRequest` defines the common authentication and package context required for any Snapshot API call. The family exists to group request types that share these basics while allowing each variant to expose the specific filters needed for different data domains.
-
 ## Constructors
 
 ### BaseRequest constructor

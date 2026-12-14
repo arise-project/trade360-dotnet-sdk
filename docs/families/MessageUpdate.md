@@ -6,8 +6,8 @@ Class [`MessageUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/MessageU
 ```mermaid
 flowchart BT
   t784["MessageUpdate"]
-  t764["FixtureMetadataUpdate"]
-  t856["HeartbeatUpdate"]
+  t772["FixtureMetadataUpdate"]
+  t860["HeartbeatUpdate"]
   t775["KeepAliveUpdate"]
   t778["LivescoreUpdate"]
   t781["MarketUpdate"]
@@ -19,8 +19,8 @@ flowchart BT
   t802["OutrightScoreUpdate"]
   t805["OutrightSettlementsUpdate"]
   t808["SettlementUpdate"]
-  t764 --> t784
-  t856 --> t784
+  t772 --> t784
+  t860 --> t784
   t775 --> t784
   t778 --> t784
   t781 --> t784

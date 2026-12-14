@@ -11,8 +11,6 @@ public class GetCitiesRequest : BaseMetadataRequest
 
 **Component family:** [`BaseRequest`](../../families/BaseRequest.md), [`BaseMetadataRequest`](../../families/BaseMetadataRequest.md)
 
-**In the [BaseMetadataRequest family](../../families/BaseMetadataRequest.md):** adds properties specific to city filtering (e.g., `IEnumerable<int>? CountryIds` if present) and any pagination fields defined in the class. Use it when retrieve city metadata, optionally limited by country or other city‑specific criteria.
-
 ## Constructors
 
 ### GetCitiesRequest constructor

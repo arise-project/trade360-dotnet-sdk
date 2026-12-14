@@ -11,8 +11,6 @@ public abstract class BaseHttpClient : IDisposable
 
 **Component family:** [`BaseHttpClient`](../../families/BaseHttpClient.md)
 
-**Family contract** ([BaseHttpClient family](../../families/BaseHttpClient.md)): BaseHttpClient abstracts the HTTP plumbing for snapshot endpoints: it creates a configured HttpClient, injects package credentials into every request, and exposes a generic `PostEntityAsync` helper that serializes a `BaseRequest` and deserialises the JSON response. The family exists so each concrete client can target a specific snapshot segment (prematch or in‑play) while reusing the shared authentication and request‑building logic.
-
 ## Constructors
 
 ### BaseHttpClient constructor

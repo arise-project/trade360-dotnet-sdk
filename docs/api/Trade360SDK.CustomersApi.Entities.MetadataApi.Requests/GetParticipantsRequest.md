@@ -11,8 +11,6 @@ public class GetParticipantsRequest : BaseMetadataRequest
 
 **Component family:** [`BaseRequest`](../../families/BaseRequest.md), [`BaseMetadataRequest`](../../families/BaseMetadataRequest.md)
 
-**In the [BaseMetadataRequest family](../../families/BaseMetadataRequest.md):** adds `IEnumerable<int>? SportIds`, `IEnumerable<int>? MarketIds`, and `IEnumerable<int>? ParticipantIds` to target specific participants. Use it when obtain participant metadata, optionally limited by sport, market, or explicit participant IDs.
-
 ## Constructors
 
 ### GetParticipantsRequest constructor

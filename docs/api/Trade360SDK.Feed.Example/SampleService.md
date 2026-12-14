@@ -7,28 +7,6 @@ Namespace: [`Trade360SDK.Feed.Example`](index.md) · Project: [Trade360SDK.Feed.
 public class SampleService : IHostedService
 ```
 
-## Overview
-
-*Written by AI from the code at this commit. Check important details against the source.*
-
-Provides an `IHostedService` implementation that creates, starts, and stops Inplay and Prematch feeds for the Trade360 SDK example application.
-
-**Responsibilities**
-
-- Create feed instances using [`IFeedFactory`](../Trade360SDK.Feed/IFeedFactory.md) and configuration monitors
-- Start both Inplay and Prematch feeds when the host starts
-- Block execution until the user presses a key, then stop the feeds
-- Stop any running feeds when the host stops
-- Respect cancellation tokens during start and stop operations
-
-**Key members**
-
-- `SampleService`: Constructor that resolves settings and creates the Inplay and Prematch feeds via [`IFeedFactory`](../Trade360SDK.Feed/IFeedFactory.md)
-- `StartAsync`: Starts both feeds, prompts the user, then stops the feeds after input
-- `StopAsync`: Stops the Inplay and Prematch feeds if they are running
-
-**Works with:** `IHostedService`, [`IFeedFactory`](../Trade360SDK.Feed/IFeedFactory.md), `IOptionsMonitor<RmqConnectionSettings>`, `IOptionsMonitor<Trade360Settings>`, [`RmqConnectionSettings`](../Trade360SDK.Feed.Configuration/RmqConnectionSettings.md), [`Trade360Settings`](../Trade360SDK.Common.Configuration/Trade360Settings.md), [`FlowType`](../Trade360SDK.Common.Entities.Enums/FlowType.md)
-
 ## Constructors
 
 ### SampleService constructor

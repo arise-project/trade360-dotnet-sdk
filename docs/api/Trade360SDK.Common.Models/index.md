@@ -8,5 +8,5 @@
 | Type | |
 |---|---|
 | [`MessageHeader`](MessageHeader.md) |  |
-| [`TransportMessageHeaders`](TransportMessageHeaders.md) | *AI:* Represents the set of header fields for a transport message, providing a strongly‑typed view of values extracted from a property dictionary. |
+| [`TransportMessageHeaders`](TransportMessageHeaders.md) |  |
 | [`WrappedMessage`](WrappedMessage.md) |  |

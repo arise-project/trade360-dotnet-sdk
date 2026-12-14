@@ -11,8 +11,6 @@ public class Bet : BaseBet
 
 **Component family:** [`BaseBet`](../../families/BaseBet.md)
 
-**In the [BaseBet family](../../families/BaseBet.md):** adds `ProviderBetId` and `CalculatedMargin` properties for bets that need a reference to the originating provider and a pre‑computed margin Use it when you need to persist or transmit the provider's bet identifier or work with a margin that has already been calculated
-
 ## Constructors
 
 ### Bet constructor

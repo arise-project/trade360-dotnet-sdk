@@ -7,29 +7,6 @@
 | Kind | App |
 | Target frameworks | net6.0 |
 
-## Overview
-
-*Written by AI from the code at this commit. Check important details against the source.*
-
-A sample application that shows how to configure and run Trade360SDK.Feed with RabbitMQ and Microsoft DI. Use it as a reference when you need to handle [`OutrightLeagueSettlementUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/OutrightLeagueSettlementUpdate.md) events in both in‑play and pre‑match contexts.
-
-**Responsibilities**
-
-- Configure a generic host with dependency injection
-- Register [`IEntityHandler`](../api/Trade360SDK.Feed/IEntityHandler-2.md) implementations for in‑play and pre‑match
-- Start and stop the feed processing via `SampleService`
-- Demonstrate service registration through `ServiceCollectionExtensions`
-- Provide a runnable example of handling settlement updates
-
-**Key types**
-
-- [`OutrightLeagueSettlementsUpdateHandlerInplay`](../api/Trade360SDK.Feed.Example.Handlers.Inplay/OutrightLeagueSettlementsUpdateHandlerInplay.md): Handles [`OutrightLeagueSettlementUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/OutrightLeagueSettlementUpdate.md) events during in‑play matches
-- [`OutrightLeagueSettlementsUpdateHandlerPrematch`](../api/Trade360SDK.Feed.Example.Handlers.Prematch/OutrightLeagueSettlementsUpdateHandlerPrematch.md): Handles [`OutrightLeagueSettlementUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/OutrightLeagueSettlementUpdate.md) events before matches start
-- `SampleService`: Implements `IHostedService` to start and stop the feed processing
-- `ServiceCollectionExtensions`: Provides extension methods to register SDK services and handlers with the DI container
-
-Depends on `Trade360SDK.Feed.RabbitMQ` for message transport, `Trade360SDK.Feed` for entity definitions, and `Trade360SDK.Microsoft.DependencyInjection` to integrate the SDK with the Microsoft DI container.
-
 ## Depends on
 
 - [Trade360SDK.Feed](Trade360SDK.Feed.md)

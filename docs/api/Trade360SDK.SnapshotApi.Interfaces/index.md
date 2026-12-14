@@ -7,5 +7,5 @@
 
 | Type | |
 |---|---|
-| [`ISnapshotInplayApiClient`](ISnapshotInplayApiClient.md) | *AI:* Defines asynchronous operations for retrieving in‑play snapshot data such as events, markets, fixtures, and live scores. |
-| [`ISnapshotPrematchApiClient`](ISnapshotPrematchApiClient.md) | *AI:* [`ISnapshotPrematchApiClient`](ISnapshotPrematchApiClient.md) defines the contract for accessing prematch snapshot data from the Trade360 API, allowing consumers to retrieve events, markets, fixtures, and livescore information in a consistent asynchronous manner. |
+| [`ISnapshotInplayApiClient`](ISnapshotInplayApiClient.md) |  |
+| [`ISnapshotPrematchApiClient`](ISnapshotPrematchApiClient.md) |  |

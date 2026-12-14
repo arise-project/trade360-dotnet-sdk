@@ -11,8 +11,6 @@ public interface IFlow
 
 **Component family:** [`IFlow`](../../families/IFlow.md)
 
-**Family contract** ([IFlow family](../../families/IFlow.md)): [`IFlow`](IFlow.md) is a marker interface that groups flow types used by the feed processing pipeline; it guarantees that a type can be passed to components expecting a flow without requiring any specific members.
-
 ## Used by
 
 [`IEntityHandler<T1, T2>`](../Trade360SDK.Feed/IEntityHandler-2.md), [`MessageProcessor<T1, T2>`](../Trade360SDK.Feed.RabbitMQ.Resolvers/MessageProcessor-2.md), `EntityHandlerComprehensiveTests`

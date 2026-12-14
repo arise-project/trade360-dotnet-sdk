@@ -7,5 +7,5 @@
 
 | Type | |
 |---|---|
-| [`SampleService`](SampleService.md) | *AI:* Provides an `IHostedService` implementation that creates, starts, and stops Inplay and Prematch feeds for the Trade360 SDK example application. |
-| [`ServiceCollectionExtensions`](ServiceCollectionExtensions.md) | *AI:* Provides an extension method to register all Trade360 entity handlers with the DI container, so consumers can add them with a single call. |
+| [`SampleService`](SampleService.md) |  |
+| [`ServiceCollectionExtensions`](ServiceCollectionExtensions.md) |  |

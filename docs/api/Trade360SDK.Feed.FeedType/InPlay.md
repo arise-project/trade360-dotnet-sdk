@@ -11,8 +11,6 @@ public class InPlay : IFlow
 
 **Component family:** [`IFlow`](../../families/IFlow.md)
 
-**In the [IFlow family](../../families/IFlow.md):** represents live‑in‑play market data flow Use it when processing events that occur while a match is ongoing
-
 ## Constructors
 
 ### InPlay constructor

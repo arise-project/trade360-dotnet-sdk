@@ -7,24 +7,6 @@ Namespace: [`Trade360SDK.Feed.RabbitMQ.Resolvers`](index.md) · Project: [Trade3
 public interface IMessageProcessor
 ```
 
-## Overview
-
-*Written by AI from the code at this commit. Check important details against the source.*
-
-Defines the contract for processing a message of a specific flow and entity type.
-
-**Responsibilities**
-
-- Expose the flow type the processor handles
-- Expose the entity type the processor handles
-- Process a message asynchronously
-
-**Key members**
-
-- `GetTypeOfTFlow`: Returns the flow type associated with the processor
-- `GetTypeOfTType`: Returns the entity type associated with the processor
-- `ProcessAsync`: Executes the processing logic for a message
-
 **Derived:** [`MessageProcessor<T1, T2>`](MessageProcessor-2.md)
 
 ## Methods

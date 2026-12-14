@@ -7,20 +7,6 @@ Namespace: [`Trade360SDK.Feed.RabbitMQ.Resolvers`](index.md) · Project: [Trade3
 public interface IMessageProcessorContainer
 ```
 
-## Overview
-
-*Written by AI from the code at this commit. Check important details against the source.*
-
-Provides a way to obtain a message processor for a specific message type.
-
-**Responsibilities**
-
-- Resolve an [`IMessageProcessor`](IMessageProcessor.md) based on an integer message type
-
-**Key members**
-
-- `GetMessageProcessor`: Returns the appropriate [`IMessageProcessor`](IMessageProcessor.md) for the given message type
-
 **Derived:** [`MessageProcessorContainer<T>`](MessageProcessorContainer-1.md)
 
 ## Methods

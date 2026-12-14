@@ -11,8 +11,6 @@ public class GetVenuesRequest : BaseMetadataRequest
 
 **Component family:** [`BaseRequest`](../../families/BaseRequest.md), [`BaseMetadataRequest`](../../families/BaseMetadataRequest.md)
 
-**In the [BaseMetadataRequest family](../../families/BaseMetadataRequest.md):** adds properties for venue filtering such as `IEnumerable<int>? LocationIds` and `IEnumerable<int>? SportIds` if defined. Use it when list venue metadata, optionally filtered by location, sport, or specific venue identifiers.
-
 ## Constructors
 
 ### GetVenuesRequest constructor

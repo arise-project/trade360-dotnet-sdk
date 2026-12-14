@@ -11,8 +11,6 @@ public class BaseStandardRequest : BaseRequest
 
 **Component family:** [`BaseRequest`](../../families/BaseRequest-2.md)
 
-**In the [BaseRequest family](../../families/BaseRequest-2.md):** adds `Leagues` collection and omits `Tournaments`; otherwise identical to the outright variant. Use it when requesting standard data that is scoped by league identifiers.
-
 ## Constructors
 
 ### BaseStandardRequest constructor

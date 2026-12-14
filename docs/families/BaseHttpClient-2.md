@@ -3,39 +3,17 @@
 
 Class [`BaseHttpClient`](../api/Trade360SDK.CustomersApi.Http/BaseHttpClient.md) in [Trade360SDK.CustomersApi](../projects/Trade360SDK.CustomersApi.md), with 3 types that implement or derive from it.
 
-## How this family works
-
-*Written by AI from the code at this commit. Check important details against the source.*
-
-BaseHttpClient supplies a configured HttpClient, package credentials, and a generic `PostEntityAsync` helper so callers can send POST requests and deserialize JSON responses. The family exists to group API clients that share this plumbing while exposing domain‑specific operations.
-
-### Variants
-
-| Type | Differs by | Use when |
-|---|---|---|
-| [`MetadataHttpClient`](../api/Trade360SDK.CustomersApi/MetadataHttpClient.md) | exposes metadata endpoints (sports, locations, leagues, markets, translations) and implements [`IMetadataHttpClient`](../api/Trade360SDK.CustomersApi.Interfaces/IMetadataHttpClient.md) | you need to read static reference data from the Customers API |
-| [`PackageDistributionHttpClient`](../api/Trade360SDK.CustomersApi/PackageDistributionHttpClient.md) | provides distribution control endpoints (status, start, stop) and implements [`IPackageDistributionHttpClient`](../api/Trade360SDK.CustomersApi.Interfaces/IPackageDistributionHttpClient.md) | you need to query or control package distribution |
-| [`SubscriptionHttpClient`](../api/Trade360SDK.CustomersApi/SubscriptionHttpClient.md) | offers fixture‑subscription operations (quota, schedule, subscribe, unsubscribe) and implements [`ISubscriptionHttpClient`](../api/Trade360SDK.CustomersApi.Interfaces/ISubscriptionHttpClient.md) | you need to manage in‑play fixture subscriptions |
-
-### Adding a variant
-
-Create a new class that inherits `BaseHttpClient` and implements a domain‑specific interface. Add public methods that build request DTOs (using [`CustomersApiMapper`](../api/Trade360SDK.CustomersApi.Mapper/CustomersApiMapper.md) if needed) and call `PostEntityAsync<T>` with the appropriate endpoint path.
-
-**Pitfalls**
-
-- All POST calls rely on the package credentials injected at construction; changing credentials later requires a new client instance.
-
 ```mermaid
 flowchart BT
-  t1546["BaseHttpClient"]
-  t1526["MetadataHttpClient"]
-  t1541["PackageDistributionHttpClient"]
-  t1560["SubscriptionHttpClient"]
-  t1526 --> t1546
-  t1541 --> t1546
-  t1560 --> t1546
+  t1466["BaseHttpClient"]
+  t1540["MetadataHttpClient"]
+  t1555["PackageDistributionHttpClient"]
+  t1562["SubscriptionHttpClient"]
+  t1540 --> t1466
+  t1555 --> t1466
+  t1562 --> t1466
   classDef abstract font-style:italic
-  class t1546 abstract
+  class t1466 abstract
 ```
 
 ## Types

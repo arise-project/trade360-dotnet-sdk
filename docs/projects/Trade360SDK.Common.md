@@ -7,36 +7,6 @@
 | Kind | Library |
 | Target frameworks | netstandard2.1 |
 
-## Overview
-
-*Written by AI from the code at this commit. Check important details against the source.*
-
-Trade360SDK.Common supplies shared data contracts, configuration objects, and helper utilities for the Trade360 SDK. Use it whenever you need consistent models for markets, fixtures, livescore, messaging, and common infrastructure across SDK components.
-
-**Responsibilities**
-
-- Define data models for markets, fixtures, livescore and related entities
-- Provide the [`Trade360Settings`](../api/Trade360SDK.Common.Configuration/Trade360Settings.md) class for SDK configuration
-- Expose message header and transport structures for API communication
-- Contain custom attributes and exception types used by the SDK
-- Offer helper methods for type discovery and common operations
-
-**Key types**
-
-- [`PackageCredentials`](../api/Trade360SDK.Common.Configuration/PackageCredentials.md): holds authentication details required by the SDK services
-- [`MessageHeader`](../api/Trade360SDK.Common.Models/MessageHeader.md): represents metadata for messages exchanged with Trade360 APIs
-- [`Trade360Settings`](../api/Trade360SDK.Common.Configuration/Trade360Settings.md): stores configurable settings such as endpoints and credentials
-- `Market`: describes a betting market and its properties
-- [`Fixture`](../api/Trade360SDK.Common.Entities.Fixtures/Fixture.md): represents a scheduled sporting event with participants and venue
-- [`Livescore`](../api/Trade360SDK.Common.Entities.Livescore/Livescore.md): captures real‑time score information for ongoing events
-- [`MarketUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/MarketUpdate.md): encapsulates changes to a market, derived from [`MessageUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/MessageUpdate.md)
-- [`Subscription`](../api/Trade360SDK.Common.Entities.Shared/Subscription.md): defines a subscription request for receiving updates
-- [`BaseBet`](../api/Trade360SDK.Common.Entities.Markets/BaseBet.md): base class for bet details used by [`Bet`](../api/Trade360SDK.Common.Entities.Markets/Bet.md)
-- [`TransportMessageHeaders`](../api/Trade360SDK.Common.Models/TransportMessageHeaders.md): provides a strongly‑typed view of transport message header fields extracted from a property dictionary
-- [`Trade360Exception`](../api/Trade360SDK.Common.Exceptions/Trade360Exception.md): represents errors returned from Trade360 services, optionally carrying error details
-- [`Trade360EntityAttribute`](../api/Trade360SDK.Common.Attributes/Trade360EntityAttribute.md): annotates a processor class with an integer entity key for registration in [`MessageProcessorContainer<TFlow>`](../api/Trade360SDK.Feed.RabbitMQ.Resolvers/MessageProcessorContainer-1.md)
-- [`Trade360AttributeHelper`](../api/Trade360SDK.Common.Helpers/Trade360AttributeHelper.md): discovers entity types marked with [`Trade360EntityAttribute`](../api/Trade360SDK.Common.Attributes/Trade360EntityAttribute.md) in the current assembly
-
 ## Used by
 
 - `Trade360SDK.Common.Entities.Tests`

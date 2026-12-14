@@ -11,8 +11,6 @@ public class BaseBet
 
 **Component family:** [`BaseBet`](../../families/BaseBet.md)
 
-**Family contract** ([BaseBet family](../../families/BaseBet.md)): BaseBet defines the common data fields for any market bet, such as identifiers, pricing, status, and settlement information. The family exists to let the SDK model generic bets (ProviderBet) and enriched bets that carry provider‑specific identifiers and calculated margins (Bet).
-
 ## Constructors
 
 ### BaseBet constructor

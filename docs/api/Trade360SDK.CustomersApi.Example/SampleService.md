@@ -7,27 +7,6 @@ Namespace: [`Trade360SDK.CustomersApi.Example`](index.md) · Project: [Trade360S
 public class SampleService : IHostedService
 ```
 
-## Overview
-
-*Written by AI from the code at this commit. Check important details against the source.*
-
-Provides a hosted background service that runs an interactive console menu for accessing the Customers API examples, allowing developers to test API calls during application startup.
-
-**Responsibilities**
-
-- Initialize API clients using configuration from [`Trade360Settings`](../Trade360SDK.Common.Configuration/Trade360Settings.md)
-- Display a console menu and read user input
-- Dispatch menu choices to appropriate handler methods
-- Log errors and service lifecycle events
-
-**Key members**
-
-- `SampleService`: Constructor that resolves logger, API factory, and settings, then creates HTTP clients for prematch and in‑play endpoints
-- `StartAsync`: Runs the menu loop, reads choices, and invokes handling logic until the user types "exit"
-- `StopAsync`: Logs service shutdown and completes the stop task
-
-**Works with:** `ILogger<SampleService>`, [`ICustomersApiFactory`](../Trade360SDK.CustomersApi.Interfaces/ICustomersApiFactory.md), `IOptionsMonitor<Trade360Settings>`, [`Trade360Settings`](../Trade360SDK.Common.Configuration/Trade360Settings.md), `CancellationToken`
-
 ## Constructors
 
 ### SampleService constructor

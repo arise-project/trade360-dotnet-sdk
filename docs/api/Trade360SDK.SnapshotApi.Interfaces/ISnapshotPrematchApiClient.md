@@ -7,28 +7,6 @@ Namespace: [`Trade360SDK.SnapshotApi.Interfaces`](index.md) · Project: [Trade36
 public interface ISnapshotPrematchApiClient
 ```
 
-## Overview
-
-*Written by AI from the code at this commit. Check important details against the source.*
-
-[`ISnapshotPrematchApiClient`](ISnapshotPrematchApiClient.md) defines the contract for accessing prematch snapshot data from the Trade360 API, allowing consumers to retrieve events, markets, fixtures, and livescore information in a consistent asynchronous manner.
-
-**Responsibilities**
-
-- Expose asynchronous methods for each snapshot data domain (events, markets, fixtures, livescore).
-- Accept request DTOs that specify query parameters for the API calls.
-- Return strongly‑typed collections of response models.
-- Support cancellation via `CancellationToken`.
-
-**Key members**
-
-- `GetEvents`: Retrieve a list of events matching the criteria in a [`GetMarketRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetMarketRequestDto.md).
-- `GetFixtureMarkets`: Fetch market data for specific fixtures based on a [`GetMarketRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetMarketRequestDto.md).
-- `GetLivescore`: Obtain live score updates using a [`GetLivescoreRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetLivescoreRequestDto.md).
-- `GetOutrightLeagues`: Return outright league fixtures according to a [`GetFixturesRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetFixturesRequestDto.md).
-
-**Works with:** [`GetMarketRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetMarketRequestDto.md), [`GetFixturesRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetFixturesRequestDto.md), [`GetLivescoreRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetLivescoreRequestDto.md), [`GetOutrightMarketsRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetOutrightMarketsRequestDto.md), [`GetOutrightFixturesRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetOutrightFixturesRequestDto.md), [`GetOutrightLivescoreRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetOutrightLivescoreRequestDto.md), [`GetEventsResponse`](../Trade360SDK.SnapshotApi.Entities.Responses/GetEventsResponse.md), [`MarketEvent`](../Trade360SDK.Common.Entities.Markets/MarketEvent.md), [`FixtureEvent`](../Trade360SDK.Common.Entities.Fixtures/FixtureEvent.md), [`LivescoreEvent`](../Trade360SDK.Common.Entities.Livescore/LivescoreEvent.md), [`GetOutrightEventsResponse`](../Trade360SDK.SnapshotApi.Entities.Responses/GetOutrightEventsResponse.md), [`GetOutrightFixtureResponse`](../Trade360SDK.SnapshotApi.Entities.Responses/GetOutrightFixtureResponse.md), [`GetOutrightMarketsResponse`](../Trade360SDK.SnapshotApi.Entities.Responses/GetOutrightMarketsResponse.md), [`GetOutrightLeagueEventsResponse`](../Trade360SDK.SnapshotApi.Entities.Responses/GetOutrightLeagueEventsResponse.md), [`GetOutrightLeaguesFixturesResponse`](../Trade360SDK.SnapshotApi.Entities.Responses/GetOutrightLeaguesFixturesResponse.md), [`GetOutrightLeaguesMarketsResponse`](../Trade360SDK.SnapshotApi.Entities.Responses/GetOutrightLeaguesMarketsResponse.md), [`GetOutrightLivescoreResponse`](../Trade360SDK.SnapshotApi.Entities.Responses/GetOutrightLivescoreResponse.md), `CancellationToken`
-
 **Derived:** [`SnapshotPrematchApiClient`](../Trade360SDK.SnapshotApi/SnapshotPrematchApiClient.md)
 
 ## Methods

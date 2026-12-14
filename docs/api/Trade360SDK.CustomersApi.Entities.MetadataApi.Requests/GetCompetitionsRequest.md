@@ -11,8 +11,6 @@ public class GetCompetitionsRequest : BaseMetadataRequest
 
 **Component family:** [`BaseRequest`](../../families/BaseRequest.md), [`BaseMetadataRequest`](../../families/BaseMetadataRequest.md)
 
-**In the [BaseMetadataRequest family](../../families/BaseMetadataRequest.md):** adds `IEnumerable<int>? SportIds`, `IEnumerable<int>? LocationIds` and a `SubscriptionState SubscriptionStatus` filter. Use it when list competitions, optionally filtered by sport, location, or subscription status.
-
 ## Constructors
 
 ### GetCompetitionsRequest constructor

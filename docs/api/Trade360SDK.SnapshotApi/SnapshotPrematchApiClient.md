@@ -11,8 +11,6 @@ public class SnapshotPrematchApiClient : BaseHttpClient, ISnapshotPrematchApiCli
 
 **Component family:** [`BaseHttpClient`](../../families/BaseHttpClient.md)
 
-**In the [BaseHttpClient family](../../families/BaseHttpClient.md):** uses `settings.Value.PrematchPackageCredentials` and prefixes all URIs with "Prematch/"; request/response DTOs map to prematch‑specific models. Use it when access to prematch fixture, score and market data is required.
-
 ## Constructors
 
 ### SnapshotPrematchApiClient constructor

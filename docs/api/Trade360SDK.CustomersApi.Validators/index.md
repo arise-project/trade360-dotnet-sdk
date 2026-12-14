@@ -7,4 +7,4 @@
 
 | Type | |
 |---|---|
-| [`GetTranslationsRequestValidator`](GetTranslationsRequestValidator.md) | *AI:* Validates a [`GetTranslationsRequest`](../Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetTranslationsRequest.md) instance before it is processed by the Customers API. |
+| [`GetTranslationsRequestValidator`](GetTranslationsRequestValidator.md) |  |

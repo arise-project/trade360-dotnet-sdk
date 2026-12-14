@@ -7,24 +7,6 @@ Namespace: [`Trade360SDK.Common.Helpers`](index.md) · Project: [Trade360SDK.Com
 public static class Trade360AttributeHelper
 ```
 
-## Overview
-
-*Written by AI from the code at this commit. Check important details against the source.*
-
-Provides a helper to discover entity types that are marked with the [`Trade360EntityAttribute`](../Trade360SDK.Common.Attributes/Trade360EntityAttribute.md) in the current assembly.
-
-**Responsibilities**
-
-- Scans the executing assembly for types with [`Trade360EntityAttribute`](../Trade360SDK.Common.Attributes/Trade360EntityAttribute.md)
-- Collects matching types into a list
-- Exposes the list for other components to use
-
-**Key members**
-
-- `GetAttributes`: Returns a List&lt;Type&gt; of all types decorated with [`Trade360EntityAttribute`](../Trade360SDK.Common.Attributes/Trade360EntityAttribute.md)
-
-**Works with:** [`Trade360EntityAttribute`](../Trade360SDK.Common.Attributes/Trade360EntityAttribute.md)
-
 ## Methods
 
 ### GetAttributes

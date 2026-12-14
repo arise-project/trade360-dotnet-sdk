@@ -7,4 +7,4 @@
 
 | Type | |
 |---|---|
-| [`Trade360EntityAttribute`](Trade360EntityAttribute.md) | *AI:* Annotates a processor class with an integer entity key used for registration in [`MessageProcessorContainer<TFlow>`](../Trade360SDK.Feed.RabbitMQ.Resolvers/MessageProcessorContainer-1.md). |
+| [`Trade360EntityAttribute`](Trade360EntityAttribute.md) |  |

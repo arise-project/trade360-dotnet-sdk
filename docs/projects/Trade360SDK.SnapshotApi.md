@@ -7,35 +7,6 @@
 | Kind | Library |
 | Target frameworks | netstandard2.1 |
 
-## Overview
-
-*Written by AI from the code at this commit. Check important details against the source.*
-
-The `Trade360SDK.SnapshotApi` library supplies strongly‑typed HTTP clients for the Trade360 snapshot endpoints (prematch, in‑play, outright). Use it in .NET Standard 2.1 applications when you need to request fixtures, live scores, markets, or competition data from the Trade360 API.
-
-**Responsibilities**
-
-- Expose request DTOs for each snapshot endpoint
-- Send HTTP requests and deserialize JSON responses
-- Apply Polly‑based retry and resilience policies
-- Provide separate clients for prematch, in‑play, and outright APIs
-- Map raw API payloads to domain response types
-- Register clients with DI via extension methods
-
-**Key types**
-
-- [`SnapshotPrematchApiClient`](../api/Trade360SDK.SnapshotApi/SnapshotPrematchApiClient.md): Concrete [`ISnapshotPrematchApiClient`](../api/Trade360SDK.SnapshotApi.Interfaces/ISnapshotPrematchApiClient.md) implementation that performs HTTP calls to prematch snapshot endpoints.
-- [`SnapshotInplayApiClient`](../api/Trade360SDK.SnapshotApi/SnapshotInplayApiClient.md): Concrete [`ISnapshotInplayApiClient`](../api/Trade360SDK.SnapshotApi.Interfaces/ISnapshotInplayApiClient.md) implementation that performs HTTP calls to in‑play snapshot endpoints.
-- [`GetFixturesRequestDto`](../api/Trade360SDK.SnapshotApi.Entities.Requests/GetFixturesRequestDto.md): DTO describing parameters for a fixtures request.
-- [`GetLiveScoreResponse`](../api/Trade360SDK.SnapshotApi.Entities.Responses/GetLiveScoreResponse.md): Strongly‑typed model representing a live‑score response.
-- `BaseHttpClient`: Abstract base class that handles HTTP communication, response deserialization, and implements `IDisposable`.
-- [`ISnapshotInplayApiClient`](../api/Trade360SDK.SnapshotApi.Interfaces/ISnapshotInplayApiClient.md): Interface defining asynchronous methods for retrieving in‑play snapshot data such as events, markets, fixtures, and live scores.
-- [`ISnapshotPrematchApiClient`](../api/Trade360SDK.SnapshotApi.Interfaces/ISnapshotPrematchApiClient.md): Interface defining asynchronous methods for retrieving prematch snapshot data such as events, markets, fixtures, and live scores.
-- `ServiceCollectionExtensions`: Extension methods that register snapshot API clients with `IServiceCollection` for dependency injection.
-- [`SnapshotApiMapper`](../api/Trade360SDK.SnapshotApi.Mapper/SnapshotApiMapper.md): Static helper that maps request DTOs to the internal request models used by the Snapshot API.
-
-Depends on `Trade360SDK.Common` for shared models and utilities, and on Microsoft.Extensions.* packages for configuration, dependency injection, HTTP handling, Polly resilience, and logging.
-
 ## Depends on
 
 - [Trade360SDK.Common](Trade360SDK.Common.md)

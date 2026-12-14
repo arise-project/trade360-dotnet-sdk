@@ -7,33 +7,6 @@ Namespace: [`Trade360SDK.Feed.RabbitMQ`](index.md) · Project: [Trade360SDK.Feed
 public class RabbitMqFeed : IFeed
 ```
 
-## Overview
-
-*Written by AI from the code at this commit. Check important details against the source.*
-
-Provides a RabbitMQ implementation of [`IFeed`](../Trade360SDK.Feed/IFeed.md) that connects to a broker, consumes messages from a resolved queue, and forwards them to the configured message processors.
-
-**Responsibilities**
-
-- Validate and store connection settings
-- Create and manage the RabbitMQ connection and channel
-- Start consumption of messages when requested
-- Stop consumption and clean up resources
-- Expose queue name resolution logic
-
-**Key members**
-
-- `Dispose`: Releases all RabbitMQ resources and disposes the feed
-- `ResolveConsumeQueueName`: Computes the queue name to consume based on [`RmqConnectionSettings`](../Trade360SDK.Feed.Configuration/RmqConnectionSettings.md) values
-- `StartAsync`: Optionally starts the distribution client, establishes the connection, and begins consuming from the resolved queue
-- `StopAsync`: Cancels ongoing work, cancels the consumer, closes the connection, and logs shutdown
-- `RabbitMqFeed(RmqConnectionSettings, Trade360Settings, IMessageProcessorContainer, FlowType, ILoggerFactory, ICustomersApiFactory)`: Constructs the feed, validates settings, creates the internal `MessageConsumer`, and prepares the distribution client if needed
-- `ConsumeQueueNameMaxLength`: Maximum allowed length for a resolved queue name
-- `StandardAmqpPlainPort`: Default port for non‑TLS AMQP connections
-- `StandardAmqpTlsPort`: Default port for TLS‑enabled AMQP connections
-
-**Works with:** [`IFeed`](../Trade360SDK.Feed/IFeed.md), [`RmqConnectionSettings`](../Trade360SDK.Feed.Configuration/RmqConnectionSettings.md), [`Trade360Settings`](../Trade360SDK.Common.Configuration/Trade360Settings.md), [`IMessageProcessorContainer`](../Trade360SDK.Feed.RabbitMQ.Resolvers/IMessageProcessorContainer.md), [`FlowType`](../Trade360SDK.Common.Entities.Enums/FlowType.md), `ILoggerFactory`, [`ICustomersApiFactory`](../Trade360SDK.CustomersApi.Interfaces/ICustomersApiFactory.md), `MessageConsumer`, [`RmqConnectionSettingsValidator`](../Trade360SDK.Feed.RabbitMQ.Validators/RmqConnectionSettingsValidator.md), [`PackageCredentials`](../Trade360SDK.Common.Configuration/PackageCredentials.md), [`RabbitMqFeedException`](../Trade360SDK.Feed.RabbitMQ.Exceptions/RabbitMqFeedException.md)
-
 **Inherits / implements:** [`IFeed`](../Trade360SDK.Feed/IFeed.md)
 
 ## Constructors

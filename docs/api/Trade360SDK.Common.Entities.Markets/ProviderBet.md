@@ -11,8 +11,6 @@ public class ProviderBet : BaseBet
 
 **Component family:** [`BaseBet`](../../families/BaseBet.md)
 
-**In the [BaseBet family](../../families/BaseBet.md):** adds no extra members; it is a plain [`BaseBet`](BaseBet.md) used when no provider‑specific data is required Use it when you only need the core bet information without any provider identifier or margin
-
 ## Constructors
 
 ### ProviderBet constructor

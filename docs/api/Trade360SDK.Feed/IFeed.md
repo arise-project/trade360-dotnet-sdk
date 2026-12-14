@@ -7,23 +7,6 @@ Namespace: [`Trade360SDK.Feed`](index.md) · Project: [Trade360SDK.Feed](../../p
 public interface IFeed : IDisposable
 ```
 
-## Overview
-
-*Written by AI from the code at this commit. Check important details against the source.*
-
-Represents a feed that can be started or stopped and releases resources when disposed.
-
-**Responsibilities**
-
-- Start the feed optionally connecting at start
-- Stop the feed
-- Dispose underlying resources
-
-**Key members**
-
-- `StartAsync`: Begins feed operation, optionally connecting immediately
-- `StopAsync`: Ends feed operation
-
 **Derived:** [`RabbitMqFeed`](../Trade360SDK.Feed.RabbitMQ/RabbitMqFeed.md)
 
 ## Methods

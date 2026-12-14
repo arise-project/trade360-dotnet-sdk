@@ -7,32 +7,6 @@ Namespace: [`Trade360SDK.SnapshotApi.Interfaces`](index.md) · Project: [Trade36
 public interface ISnapshotInplayApiClient
 ```
 
-## Overview
-
-*Written by AI from the code at this commit. Check important details against the source.*
-
-Defines asynchronous operations for retrieving in‑play snapshot data such as events, markets, fixtures, and live scores.
-
-**Responsibilities**
-
-- Fetch a list of events matching a market request
-- Retrieve markets for a specific fixture
-- Obtain fixture details
-- Get live‑score information
-- Access outright league events, leagues, and markets
-
-**Key members**
-
-- `GetEvents`: Returns events for the given market request
-- `GetFixtureMarkets`: Returns markets for a specific fixture
-- `GetFixtures`: Returns fixture information
-- `GetLivescore`: Returns live‑score data
-- `GetOutrightLeagueEvents`: Returns outright league events
-- `GetOutrightLeagues`: Returns outright league fixtures
-- `GetOutrightLeaguesMarkets`: Returns outright league markets
-
-**Works with:** [`GetMarketRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetMarketRequestDto.md), [`GetFixturesRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetFixturesRequestDto.md), [`GetLivescoreRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetLivescoreRequestDto.md), [`GetOutrightFixturesRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetOutrightFixturesRequestDto.md), [`MarketEvent`](../Trade360SDK.Common.Entities.Markets/MarketEvent.md), [`FixtureEvent`](../Trade360SDK.Common.Entities.Fixtures/FixtureEvent.md), [`GetEventsResponse`](../Trade360SDK.SnapshotApi.Entities.Responses/GetEventsResponse.md), [`GetLiveScoreResponse`](../Trade360SDK.SnapshotApi.Entities.Responses/GetLiveScoreResponse.md), [`GetOutrightLeagueEventsResponse`](../Trade360SDK.SnapshotApi.Entities.Responses/GetOutrightLeagueEventsResponse.md), [`GetOutrightLeaguesFixturesResponse`](../Trade360SDK.SnapshotApi.Entities.Responses/GetOutrightLeaguesFixturesResponse.md), [`GetOutrightLeaguesMarketsResponse`](../Trade360SDK.SnapshotApi.Entities.Responses/GetOutrightLeaguesMarketsResponse.md), `CancellationToken`
-
 **Derived:** [`SnapshotInplayApiClient`](../Trade360SDK.SnapshotApi/SnapshotInplayApiClient.md)
 
 ## Methods

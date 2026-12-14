@@ -7,34 +7,6 @@
 | Kind | Library |
 | Target frameworks | netstandard2.1 |
 
-## Overview
-
-*Written by AI from the code at this commit. Check important details against the source.*
-
-Provides a RabbitMQ‑based implementation of the feed abstraction. Use it when you need to publish or consume market data through RabbitMQ inside a Trade360 feed pipeline.
-
-**Responsibilities**
-
-- Create and configure RabbitMQ connections
-- Resolve and invoke message processors per flow
-- Expose [`IFeed`](../api/Trade360SDK.Feed/IFeed.md) and [`IFeedFactory`](../api/Trade360SDK.Feed/IFeedFactory.md) implementations for RabbitMQ
-- Validate RabbitMQ connection settings
-- Register RabbitMQ services in the DI container
-
-**Key types**
-
-- [`IMessageProcessorContainer`](../api/Trade360SDK.Feed.RabbitMQ.Resolvers/IMessageProcessorContainer.md): Container that resolves an [`IMessageProcessor`](../api/Trade360SDK.Feed.RabbitMQ.Resolvers/IMessageProcessor.md) for a given message type
-- [`IMessageProcessor`](../api/Trade360SDK.Feed.RabbitMQ.Resolvers/IMessageProcessor.md): Contract for processing a single message of a specific flow and entity type
-- [`MessageProcessorContainer<TFlow>`](../api/Trade360SDK.Feed.RabbitMQ.Resolvers/MessageProcessorContainer-1.md): Concrete [`IMessageProcessorContainer`](../api/Trade360SDK.Feed.RabbitMQ.Resolvers/IMessageProcessorContainer.md) that collects processors for a flow and looks them up by the entity key
-- [`MessageProcessor<T, TFlow>`](../api/Trade360SDK.Feed.RabbitMQ.Resolvers/MessageProcessor-2.md): Deserializes RabbitMQ payload to the concrete message type and delegates handling to an [`IEntityHandler`](../api/Trade360SDK.Feed/IEntityHandler-2.md) for flow `TFlow`
-- [`RabbitMqFeed`](../api/Trade360SDK.Feed.RabbitMQ/RabbitMqFeed.md): [`IFeed`](../api/Trade360SDK.Feed/IFeed.md) implementation that connects to RabbitMQ, consumes messages, and forwards them to the resolved processors
-- [`RabbitMqFeedFactory`](../api/Trade360SDK.Feed.RabbitMQ/RabbitMqFeedFactory.md): [`IFeedFactory`](../api/Trade360SDK.Feed/IFeedFactory.md) that builds a [`RabbitMqFeed`](../api/Trade360SDK.Feed.RabbitMQ/RabbitMqFeed.md) using services from an `IServiceProvider`
-- [`RabbitMqFeedException`](../api/Trade360SDK.Feed.RabbitMQ.Exceptions/RabbitMqFeedException.md): Exception type for errors occurring in the RabbitMQ feed
-- [`FeedServiceCollectionExtensions`](../api/Trade360SDK.Feed.RabbitMQ.Extensions/FeedServiceCollectionExtensions.md): Extension methods that register all RabbitMQ feed components into an `IServiceCollection`
-- [`RmqConnectionSettingsValidator`](../api/Trade360SDK.Feed.RabbitMQ.Validators/RmqConnectionSettingsValidator.md): Validates a [`RmqConnectionSettings`](../api/Trade360SDK.Feed.Configuration/RmqConnectionSettings.md) instance to ensure required RabbitMQ parameters are present and valid
-
-Relies on `Trade360SDK.Feed` for core feed contracts and on `Trade360SDK.Microsoft.DependencyInjection` to register RabbitMQ feed services in the dependency‑injection container.
-
 ## Depends on
 
 - [Trade360SDK.Feed](Trade360SDK.Feed.md)

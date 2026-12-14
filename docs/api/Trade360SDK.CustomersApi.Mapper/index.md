@@ -7,4 +7,4 @@
 
 | Type | |
 |---|---|
-| [`CustomersApiMapper`](CustomersApiMapper.md) | *AI:* Provides a single place to convert Customers API DTO objects into the corresponding request models used by the SDK, keeping mapping logic centralized and consistent. |
+| [`CustomersApiMapper`](CustomersApiMapper.md) |  |

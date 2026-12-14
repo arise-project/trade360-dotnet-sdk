@@ -11,8 +11,6 @@ public class GetLeaguesRequest : BaseMetadataRequest
 
 **Component family:** [`BaseRequest`](../../families/BaseRequest.md), [`BaseMetadataRequest`](../../families/BaseMetadataRequest.md)
 
-**In the [BaseMetadataRequest family](../../families/BaseMetadataRequest.md):** adds properties for league filtering such as `IEnumerable<int>? SportIds` and possibly IEnumerable&lt;int&gt;? CompetitionIds if defined. Use it when fetch league metadata with sport or competition constraints.
-
 ## Constructors
 
 ### GetLeaguesRequest constructor

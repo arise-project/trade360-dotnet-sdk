@@ -11,8 +11,6 @@ public class SubscriptionHttpClient : BaseHttpClient, ISubscriptionHttpClient
 
 **Component family:** [`BaseHttpClient`](../../families/BaseHttpClient-2.md)
 
-**In the [BaseHttpClient family](../../families/BaseHttpClient-2.md):** offers fixture‑subscription operations (quota, schedule, subscribe, unsubscribe) and implements [`ISubscriptionHttpClient`](../Trade360SDK.CustomersApi.Interfaces/ISubscriptionHttpClient.md) Use it when you need to manage in‑play fixture subscriptions
-
 ## Constructors
 
 ### SubscriptionHttpClient constructor

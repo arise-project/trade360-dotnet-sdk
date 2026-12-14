@@ -7,27 +7,6 @@ Namespace: [`Trade360SDK.SnapshotApi.Extensions`](index.md) · Project: [Trade36
 public static class ServiceCollectionExtensions
 ```
 
-## Overview
-
-*Written by AI from the code at this commit. Check important details against the source.*
-
-Provides extension methods that register Trade360 snapshot API clients with the .NET dependency injection container, so applications can obtain configured in‑play and prematch snapshot clients via IServiceCollection.
-
-**Responsibilities**
-
-- Register an HttpClient for [`ISnapshotInplayApiClient`](../Trade360SDK.SnapshotApi.Interfaces/ISnapshotInplayApiClient.md) with base address from [`Trade360Settings`](../Trade360SDK.Common.Configuration/Trade360Settings.md)
-- Register an HttpClient for [`ISnapshotPrematchApiClient`](../Trade360SDK.SnapshotApi.Interfaces/ISnapshotPrematchApiClient.md) with base address from [`Trade360Settings`](../Trade360SDK.Common.Configuration/Trade360Settings.md)
-- Attach retry and circuit‑breaker policies to the HttpClients
-- Add transient implementations of the snapshot client interfaces
-- Return the modified IServiceCollection for chaining
-
-**Key members**
-
-- `AddTrade360InplaySnapshotClient`: Registers [`ISnapshotInplayApiClient`](../Trade360SDK.SnapshotApi.Interfaces/ISnapshotInplayApiClient.md) HttpClient, configures its BaseAddress, adds retry and circuit‑breaker policies, and registers the client as a transient service
-- `AddTrade360PrematchSnapshotClient`: Registers [`ISnapshotPrematchApiClient`](../Trade360SDK.SnapshotApi.Interfaces/ISnapshotPrematchApiClient.md) HttpClient, configures its BaseAddress, adds retry and circuit‑breaker policies, and registers the client as a transient service
-
-**Works with:** `IServiceCollection`, [`ISnapshotInplayApiClient`](../Trade360SDK.SnapshotApi.Interfaces/ISnapshotInplayApiClient.md), [`SnapshotInplayApiClient`](../Trade360SDK.SnapshotApi/SnapshotInplayApiClient.md), [`ISnapshotPrematchApiClient`](../Trade360SDK.SnapshotApi.Interfaces/ISnapshotPrematchApiClient.md), [`SnapshotPrematchApiClient`](../Trade360SDK.SnapshotApi/SnapshotPrematchApiClient.md), `IOptions<Trade360Settings>`, [`Trade360Settings`](../Trade360SDK.Common.Configuration/Trade360Settings.md)
-
 ## Methods
 
 ### AddTrade360InplaySnapshotClient

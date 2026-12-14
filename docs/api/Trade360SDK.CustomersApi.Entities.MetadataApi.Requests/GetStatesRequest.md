@@ -11,8 +11,6 @@ public class GetStatesRequest : BaseMetadataRequest
 
 **Component family:** [`BaseRequest`](../../families/BaseRequest.md), [`BaseMetadataRequest`](../../families/BaseMetadataRequest.md)
 
-**In the [BaseMetadataRequest family](../../families/BaseMetadataRequest.md):** adds any geographic filter properties present (e.g., `IEnumerable<int>? CountryIds`) to return state or province data. Use it when retrieve state or province information for given countries.
-
 ## Constructors
 
 ### GetStatesRequest constructor

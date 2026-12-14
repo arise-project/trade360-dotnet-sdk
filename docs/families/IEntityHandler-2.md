@@ -3,40 +3,6 @@
 
 Interface [`IEntityHandler<T1, T2>`](../api/Trade360SDK.Feed/IEntityHandler-2.md) in [Trade360SDK.Feed](../projects/Trade360SDK.Feed.md), with 22 types that implement or derive from it.
 
-## How this family works
-
-*Written by AI from the code at this commit. Check important details against the source.*
-
-The [`IEntityHandler<TType,TFlow>`](../api/Trade360SDK.Feed/IEntityHandler-2.md) interface defines a single async method `ProcessAsync` that receives a transport header, a message header, and a domain entity. Implementations handle one specific entity type for a specific feed flow (e.g., [`InPlay`](../api/Trade360SDK.Feed.FeedType/InPlay.md) or `Prematch`). The family provides a plug‑in point for each distinct feed message so the SDK can route messages to the correct handler without hard‑coded switches.
-
-### Variants
-
-| Type | Differs by | Use when |
-|---|---|---|
-| `HeartbeatHandlerInplay` | handles [`HeartbeatUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/HeartbeatUpdate.md) entities for the [`InPlay`](../api/Trade360SDK.Feed.FeedType/InPlay.md) flow | processing heartbeat messages while the market is live |
-| `HeartbeatHandlerPrematch` | handles [`HeartbeatUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/HeartbeatUpdate.md) entities for the `Prematch` flow | processing heartbeat messages before the market opens |
-| `OutrightLeagueMarketsUpdateHandlerInplay` | handles [`OutrightLeagueMarketUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/OutrightLeagueMarketUpdate.md) for [`InPlay`](../api/Trade360SDK.Feed.FeedType/InPlay.md) | updating outright league market data while live |
-| `OutrightLeagueMarketsUpdateHandlerPrematch` | handles [`OutrightLeagueMarketUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/OutrightLeagueMarketUpdate.md) for `Prematch` | updating outright league market data before play |
-| [`OutrightLeagueSettlementsUpdateHandlerInplay`](../api/Trade360SDK.Feed.Example.Handlers.Inplay/OutrightLeagueSettlementsUpdateHandlerInplay.md) | handles [`OutrightLeagueSettlementUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/OutrightLeagueSettlementUpdate.md) for [`InPlay`](../api/Trade360SDK.Feed.FeedType/InPlay.md) | processing league settlement information during live feed |
-| [`OutrightLeagueSettlementsUpdateHandlerPrematch`](../api/Trade360SDK.Feed.Example.Handlers.Prematch/OutrightLeagueSettlementsUpdateHandlerPrematch.md) | handles [`OutrightLeagueSettlementUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/OutrightLeagueSettlementUpdate.md) for `Prematch` | processing league settlement information before play |
-| `OutrightLeagueUpdateHandlerInplay` | handles OutrightLeagueUpdate for [`InPlay`](../api/Trade360SDK.Feed.FeedType/InPlay.md) | updating outright league details while live |
-| `OutrightLeagueUpdateHandlerPrematch` | handles OutrightLeagueUpdate for `Prematch` | updating outright league details before play |
-| `SettlementUpdateHandlerInplay` | handles SettlementUpdate for [`InPlay`](../api/Trade360SDK.Feed.FeedType/InPlay.md) | processing settlement information while live |
-| `SettlementUpdateHandlerPrematch` | handles SettlementUpdate for `Prematch` | processing settlement information before the match |
-
-### Adding a variant
-
-Create a new handler by implementing IEntityHandler&lt;YourEntity, YourFlow&gt; (or inheriting from an existing handler) and providing a concrete `ProcessAsync` that processes the entity. No additional base class is required; the SDK discovers implementations via DI registration or assembly scanning.
-
-### Creating and registering
-
-Handlers are registered with the DI container (e.g., services.AddTransient&lt;IEntityHandler&lt;,&gt;, YourHandler&gt;()) or discovered automatically by scanning the `Trade360SDK.Feed.Example` assembly. The container resolves the correct generic [`IEntityHandler<TType,TFlow>`](../api/Trade360SDK.Feed/IEntityHandler-2.md) at runtime based on the incoming message type and flow.
-
-**Pitfalls**
-
-- Handlers must be public or internal and have a parameterless constructor for DI to instantiate them.
-- The generic type arguments must exactly match the entity and flow types used by the feed; mismatched types will never be resolved.
-
 ```mermaid
 flowchart BT
   t1672[/"IEntityHandler#lt;T1, T2#gt;"/]
@@ -44,18 +10,18 @@ flowchart BT
   t2043["FixtureMarketUpdateHandlerPrematch"]
   t2019["FixtureMetadataUpdateHandlerInplay"]
   t2046["FixtureMetadataUpdateHandlerPrematch"]
-  t2022["HeartbeatHandlerInplay"]
-  t2049["HeartbeatHandlerPrematch"]
-  t2025["KeepAliveUpdateHandlerInplay"]
-  t2052["KeepAliveUpdateHandlerPrematch"]
-  t2028["LivescoreUpdateHandlerInplay"]
+  t2031["HeartbeatHandlerInplay"]
+  t2052["HeartbeatHandlerPrematch"]
+  t2022["KeepAliveUpdateHandlerInplay"]
+  t2049["KeepAliveUpdateHandlerPrematch"]
+  t2025["LivescoreUpdateHandlerInplay"]
   t2055["LivescoreUpdateHandlerPrematch"]
   t2058["OutrightFixtureMarketUpdateHandlerPrematch"]
   t2061["OutrightFixtureUpdateHandlerPrematch"]
-  t2031["OutrightLeagueMarketsUpdateHandlerInplay"]
-  t2064["OutrightLeagueMarketsUpdateHandlerPrematch"]
+  t2028["OutrightLeagueMarketsUpdateHandlerInplay"]
+  t2067["OutrightLeagueMarketsUpdateHandlerPrematch"]
   t2034["OutrightLeagueSettlementsUpdateHandlerInplay"]
-  t2067["OutrightLeagueSettlementsUpdateHandlerPrematch"]
+  t2064["OutrightLeagueSettlementsUpdateHandlerPrematch"]
   t2037["OutrightLeagueUpdateHandlerInplay"]
   t2070["OutrightLeagueUpdateHandlerPrematch"]
   t2073["OutrightScoreUpdateHandlerPrematch"]
@@ -64,22 +30,22 @@ flowchart BT
   t2079["SettlementUpdateHandlerPrematch"]
   t2016 -.-> t1672
   t2019 -.-> t1672
+  t2031 -.-> t1672
   t2022 -.-> t1672
   t2025 -.-> t1672
   t2028 -.-> t1672
-  t2031 -.-> t1672
   t2034 -.-> t1672
   t2037 -.-> t1672
   t2040 -.-> t1672
   t2043 -.-> t1672
   t2046 -.-> t1672
-  t2049 -.-> t1672
   t2052 -.-> t1672
+  t2049 -.-> t1672
   t2055 -.-> t1672
   t2058 -.-> t1672
   t2061 -.-> t1672
-  t2064 -.-> t1672
   t2067 -.-> t1672
+  t2064 -.-> t1672
   t2070 -.-> t1672
   t2073 -.-> t1672
   t2076 -.-> t1672

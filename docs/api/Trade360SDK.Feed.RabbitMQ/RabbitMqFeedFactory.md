@@ -7,25 +7,6 @@ Namespace: [`Trade360SDK.Feed.RabbitMQ`](index.md) · Project: [Trade360SDK.Feed
 public class RabbitMqFeedFactory : IFeedFactory
 ```
 
-## Overview
-
-*Written by AI from the code at this commit. Check important details against the source.*
-
-Concrete [`IFeedFactory`](../Trade360SDK.Feed/IFeedFactory.md) that builds a [`RabbitMqFeed`](RabbitMqFeed.md) by resolving required services from an `IServiceProvider`.
-
-**Responsibilities**
-
-- Resolve `ILoggerFactory` and [`ICustomersApiFactory`](../Trade360SDK.CustomersApi.Interfaces/ICustomersApiFactory.md) from the service provider
-- Select the appropriate [`MessageProcessorContainer`](../Trade360SDK.Feed.RabbitMQ.Resolvers/MessageProcessorContainer-1.md) based on [`FlowType`](../Trade360SDK.Common.Entities.Enums/FlowType.md)
-- Instantiate and return a configured [`RabbitMqFeed`](RabbitMqFeed.md)
-
-**Key members**
-
-- `CreateFeed`: Creates a [`RabbitMqFeed`](RabbitMqFeed.md) with resolved dependencies and the provided settings
-- `RabbitMqFeedFactory(IServiceProvider)`: Stores the `IServiceProvider` for later service resolution
-
-**Works with:** [`IFeedFactory`](../Trade360SDK.Feed/IFeedFactory.md), `IServiceProvider`, `ILoggerFactory`, [`ICustomersApiFactory`](../Trade360SDK.CustomersApi.Interfaces/ICustomersApiFactory.md), [`MessageProcessorContainer<InPlay>`](../Trade360SDK.Feed.RabbitMQ.Resolvers/MessageProcessorContainer-1.md), [`MessageProcessorContainer<PreMatch>`](../Trade360SDK.Feed.RabbitMQ.Resolvers/MessageProcessorContainer-1.md), [`RabbitMqFeed`](RabbitMqFeed.md), [`RmqConnectionSettings`](../Trade360SDK.Feed.Configuration/RmqConnectionSettings.md), [`Trade360Settings`](../Trade360SDK.Common.Configuration/Trade360Settings.md), [`FlowType`](../Trade360SDK.Common.Entities.Enums/FlowType.md)
-
 **Inherits / implements:** [`IFeedFactory`](../Trade360SDK.Feed/IFeedFactory.md)
 
 ## Constructors

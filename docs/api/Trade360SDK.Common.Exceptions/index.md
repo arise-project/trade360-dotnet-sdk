@@ -7,4 +7,4 @@
 
 | Type | |
 |---|---|
-| [`Trade360Exception`](Trade360Exception.md) | *AI:* Represents errors returned from Trade360 services, optionally carrying a collection of error details. |
+| [`Trade360Exception`](Trade360Exception.md) |  |

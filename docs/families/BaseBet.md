@@ -3,32 +3,6 @@
 
 Class [`BaseBet`](../api/Trade360SDK.Common.Entities.Markets/BaseBet.md) in [Trade360SDK.Common](../projects/Trade360SDK.Common.md), with 2 types that implement or derive from it.
 
-## How this family works
-
-*Written by AI from the code at this commit. Check important details against the source.*
-
-BaseBet defines the common data fields for any market bet, such as identifiers, pricing, status, and settlement information. The family exists to let the SDK model generic bets (ProviderBet) and enriched bets that carry provider‑specific identifiers and calculated margins (Bet).
-
-### Variants
-
-| Type | Differs by | Use when |
-|---|---|---|
-| [`Bet`](../api/Trade360SDK.Common.Entities.Markets/Bet.md) | adds `ProviderBetId` and `CalculatedMargin` properties for bets that need a reference to the originating provider and a pre‑computed margin | you need to persist or transmit the provider's bet identifier or work with a margin that has already been calculated |
-| [`ProviderBet`](../api/Trade360SDK.Common.Entities.Markets/ProviderBet.md) | adds no extra members; it is a plain [`BaseBet`](../api/Trade360SDK.Common.Entities.Markets/BaseBet.md) used when no provider‑specific data is required | you only need the core bet information without any provider identifier or margin |
-
-### Adding a variant
-
-Create a new variant by inheriting from [`BaseBet`](../api/Trade360SDK.Common.Entities.Markets/BaseBet.md) and adding the required extra properties or behavior. Override or hide members only if you need custom serialization or validation; otherwise the base implementation is sufficient.
-
-### Creating and registering
-
-The SDK does not register these types in the DI container; they are instantiated directly by the consuming code or by factory methods that return [`BaseBet`](../api/Trade360SDK.Common.Entities.Markets/BaseBet.md) or a concrete subclass.
-
-**Pitfalls**
-
-- Choosing [`ProviderBet`](../api/Trade360SDK.Common.Entities.Markets/ProviderBet.md) when you later need a provider identifier will require a type cast or redesign.
-- [`Bet`](../api/Trade360SDK.Common.Entities.Markets/Bet.md) stores `CalculatedMargin` as `float?`; precision loss may be an issue for high‑value calculations.
-
 ```mermaid
 flowchart BT
   t711["BaseBet"]

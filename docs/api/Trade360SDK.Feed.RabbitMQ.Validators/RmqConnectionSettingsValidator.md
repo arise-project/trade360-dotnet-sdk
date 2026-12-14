@@ -7,27 +7,6 @@ Namespace: [`Trade360SDK.Feed.RabbitMQ.Validators`](index.md) · Project: [Trade
 public static class RmqConnectionSettingsValidator
 ```
 
-## Overview
-
-*Written by AI from the code at this commit. Check important details against the source.*
-
-Validates a [`RmqConnectionSettings`](../Trade360SDK.Feed.Configuration/RmqConnectionSettings.md) instance to ensure all required RabbitMQ connection parameters are present and within allowed ranges, preventing runtime configuration errors.
-
-**Responsibilities**
-
-- Check that required string properties (Host, VirtualHost, UserName) are not null or whitespace
-- Ensure numeric properties (Port, PackageId) meet positivity constraints
-- Enforce logical relationship between PackageId and CustomQueueName
-- Provide constants that define allowed bounds for NetworkRecoveryInterval
-
-**Key members**
-
-- `Validate`: Runs all validation checks on a [`RmqConnectionSettings`](../Trade360SDK.Feed.Configuration/RmqConnectionSettings.md) object and throws ArgumentException for violations
-- `MaxNetworkRecoveryIntervalSeconds`: Defines the upper bound for NetworkRecoveryInterval in seconds
-- `MinNetworkRecoveryIntervalSeconds`: Defines the lower bound for NetworkRecoveryInterval in seconds
-
-**Works with:** [`RmqConnectionSettings`](../Trade360SDK.Feed.Configuration/RmqConnectionSettings.md)
-
 ## Methods
 
 ### Validate

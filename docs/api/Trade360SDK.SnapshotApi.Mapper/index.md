@@ -7,4 +7,4 @@
 
 | Type | |
 |---|---|
-| [`SnapshotApiMapper`](SnapshotApiMapper.md) | *AI:* Provides static mapping functions that translate incoming request DTOs into the internal request models used by the Snapshot API, ensuring a single place for property copying logic. |
+| [`SnapshotApiMapper`](SnapshotApiMapper.md) |  |

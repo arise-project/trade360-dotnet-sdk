@@ -7,4 +7,4 @@
 
 | Type | |
 |---|---|
-| [`FeedServiceCollectionExtensions`](FeedServiceCollectionExtensions.md) | *AI:* Provides extension method to register all RabbitMQ feed components into the DI container, enabling the Trade360 feed SDK to be used via dependency injection. |
+| [`FeedServiceCollectionExtensions`](FeedServiceCollectionExtensions.md) |  |

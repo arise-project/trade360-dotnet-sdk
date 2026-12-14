@@ -11,8 +11,6 @@ public interface IEntityHandler<in TType, TFlow> where TFlow : IFlow where TType
 
 **Component family:** [`IEntityHandler<T1, T2>`](../../families/IEntityHandler-2.md)
 
-**Family contract** ([IEntityHandler&lt;T1, T2&gt; family](../../families/IEntityHandler-2.md)): The [`IEntityHandler<TType,TFlow>`](IEntityHandler-2.md) interface defines a single async method `ProcessAsync` that receives a transport header, a message header, and a domain entity. Implementations handle one specific entity type for a specific feed flow (e.g., [`InPlay`](../Trade360SDK.Feed.FeedType/InPlay.md) or `Prematch`). The family provides a plug‑in point for each distinct feed message so the SDK can route messages to the correct handler without hard‑coded switches.
-
 ## Methods
 
 ### ProcessAsync

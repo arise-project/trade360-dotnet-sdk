@@ -5,57 +5,25 @@ Class [`BaseMetadataRequest`](../api/Trade360SDK.CustomersApi.Entities.MetadataA
 
 Part of the larger family [BaseRequest](BaseRequest.md).
 
-## How this family works
-
-*Written by AI from the code at this commit. Check important details against the source.*
-
-The [`BaseMetadataRequest`](../api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/BaseMetadataRequest.md) class inherits from `BaseRequest` and adds a nullable `LanguageId` property, serving as the common base for all metadata‑related request objects that may need a language context.
-
-### Variants
-
-| Type | Differs by | Use when |
-|---|---|---|
-| [`GetCitiesRequest`](../api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetCitiesRequest.md) | adds properties specific to city filtering (e.g., `IEnumerable<int>? CountryIds` if present) and any pagination fields defined in the class. | retrieve city metadata, optionally limited by country or other city‑specific criteria. |
-| [`GetCompetitionsRequest`](../api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetCompetitionsRequest.md) | adds `IEnumerable<int>? SportIds`, `IEnumerable<int>? LocationIds` and a `SubscriptionState SubscriptionStatus` filter. | list competitions, optionally filtered by sport, location, or subscription status. |
-| [`GetLeaguesRequest`](../api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetLeaguesRequest.md) | adds properties for league filtering such as `IEnumerable<int>? SportIds` and possibly IEnumerable&lt;int&gt;? CompetitionIds if defined. | fetch league metadata with sport or competition constraints. |
-| [`GetMarketsRequest`](../api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetMarketsRequest.md) | adds collections for `SportIds`, `LocationIds`, `LeagueIds`, `MarketIds`, a nullable `IsSettleable`, and a required [`MarketType`](../api/Trade360SDK.Common.Entities.Enums/MarketType.md) enum; also repeats `LanguageId` for clarity. | query market definitions with detailed filtering on sport, location, league, market identifiers, settleability, or market type. |
-| [`GetParticipantsRequest`](../api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetParticipantsRequest.md) | adds `IEnumerable<int>? SportIds`, `IEnumerable<int>? MarketIds`, and `IEnumerable<int>? ParticipantIds` to target specific participants. | obtain participant metadata, optionally limited by sport, market, or explicit participant IDs. |
-| [`GetStatesRequest`](../api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetStatesRequest.md) | adds any geographic filter properties present (e.g., `IEnumerable<int>? CountryIds`) to return state or province data. | retrieve state or province information for given countries. |
-| [`GetTranslationsRequest`](../api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetTranslationsRequest.md) | adds filter collections for `SportIds`, `LocationIds`, `LeagueIds`, `MarketIds`, `ParticipantIds`, and `Languages` to select which translations to return. | fetch translation strings for selected entities and languages. |
-| [`GetVenuesRequest`](../api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetVenuesRequest.md) | adds properties for venue filtering such as `IEnumerable<int>? LocationIds` and `IEnumerable<int>? SportIds` if defined. | list venue metadata, optionally filtered by location, sport, or specific venue identifiers. |
-
-### Adding a variant
-
-Create a new request type by inheriting from [`BaseMetadataRequest`](../api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/BaseMetadataRequest.md) and adding properties that represent the filters required for the new metadata endpoint. No methods need overriding; the base class only supplies the `LanguageId` property.
-
-### Creating and registering
-
-Requests are instantiated by client code and passed to the corresponding API method (e.g., a `MetadataApi` method). No DI registration is required for the request types.
-
-**Pitfalls**
-
-- All derived request types expose a `LanguageId` property; setting it on both the base and derived instance can be redundant—use the derived property.
-- Nullable collection properties (`IEnumerable<int>?`) are omitted from the query when null; populate only the filters you need to avoid unnecessary parameters.
-
 ```mermaid
 flowchart BT
-  t995["BaseMetadataRequest"]
-  t998["GetCitiesRequest"]
+  t991["BaseMetadataRequest"]
+  t994["GetCitiesRequest"]
   t1014["GetCompetitionsRequest"]
   t1057["GetLeaguesRequest"]
   t1068["GetMarketsRequest"]
-  t1086["GetParticipantsRequest"]
+  t1077["GetParticipantsRequest"]
   t1120["GetStatesRequest"]
   t1142["GetTranslationsRequest"]
-  t1159["GetVenuesRequest"]
-  t998 --> t995
-  t1014 --> t995
-  t1057 --> t995
-  t1068 --> t995
-  t1086 --> t995
-  t1120 --> t995
-  t1142 --> t995
-  t1159 --> t995
+  t1150["GetVenuesRequest"]
+  t994 --> t991
+  t1014 --> t991
+  t1057 --> t991
+  t1068 --> t991
+  t1077 --> t991
+  t1120 --> t991
+  t1142 --> t991
+  t1150 --> t991
 ```
 
 ## Types
