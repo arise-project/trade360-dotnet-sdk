@@ -1,0 +1,2230 @@
+{
+  "RunId": "ac2de6ea-72d0-4c75-8656-e4286cd24289",
+  "Repository": "lsportsltd/trade360-dotnet-sdk",
+  "Branch": "main",
+  "Commit": "6bb23bf94f9a5700412f835929ef0bf5d886bd2f",
+  "Solution": "trade360-dotnet-sdk.sln",
+  "OptionsHash": "aa619a1409ed590a",
+  "SharedWithRun": null,
+  "Options": {
+    "Solution": null,
+    "Sections": [
+      "overview",
+      "architecture",
+      "projects",
+      "features",
+      "api-reference",
+      "diagrams",
+      "examples"
+    ],
+    "Audience": "api-users",
+    "DetailLevel": "standard",
+    "Language": "auto",
+    "DocsFolder": "docs",
+    "ExactApi": true,
+    "IncludeInternal": false,
+    "ImproveReadme": false
+  },
+  "StartedUtc": "2026-12-14T16:40:54.5916462Z",
+  "ElapsedSeconds": 5.4,
+  "LimitMinutes": 15,
+  "PlannedPages": 345,
+  "FinishedPages": 344,
+  "StageSeconds": {
+    "Validating": 0.01,
+    "Cloning": 2.73,
+    "Scanning": 0.13,
+    "Indexing": 2.5
+  },
+  "Inventory": {
+    "Solutions": 1,
+    "Projects": 15,
+    "CSharpFiles": 487
+  },
+  "Index": {
+    "Projects": 15,
+    "SkippedProjects": [],
+    "Files": 487,
+    "Lines": 41203,
+    "Types": 573,
+    "PublicTypes": 272,
+    "PublicMembers": 1617,
+    "Families": 9,
+    "Registrations": 60,
+    "FilesWithSyntaxErrors": 0,
+    "Seconds": 2.46,
+    "TimeBudgetReached": false
+  },
+  "Families": [
+    {
+      "Root": "Trade360SDK.Feed.IEntityHandler\u003CT1, T2\u003E",
+      "Kind": "Interface",
+      "Project": "Trade360SDK.Feed",
+      "Members": 22,
+      "Label": null,
+      "Summary": null
+    },
+    {
+      "Root": "Trade360SDK.CustomersApi.Entities.Base.BaseRequest",
+      "Kind": "Class",
+      "Project": "Trade360SDK.CustomersApi",
+      "Members": 19,
+      "Label": null,
+      "Summary": null
+    },
+    {
+      "Root": "Trade360SDK.Common.Entities.MessageTypes.MessageUpdate",
+      "Kind": "Class",
+      "Project": "Trade360SDK.Common",
+      "Members": 13,
+      "Label": null,
+      "Summary": null
+    },
+    {
+      "Root": "Trade360SDK.CustomersApi.Entities.MetadataApi.Requests.BaseMetadataRequest",
+      "Kind": "Class",
+      "Project": "Trade360SDK.CustomersApi",
+      "Members": 8,
+      "Label": null,
+      "Summary": null
+    },
+    {
+      "Root": "Trade360SDK.SnapshotApi.Http.BaseHttpClient",
+      "Kind": "Class",
+      "Project": "Trade360SDK.SnapshotApi",
+      "Members": 2,
+      "Label": null,
+      "Summary": null
+    },
+    {
+      "Root": "Trade360SDK.CustomersApi.Http.BaseHttpClient",
+      "Kind": "Class",
+      "Project": "Trade360SDK.CustomersApi",
+      "Members": 3,
+      "Label": null,
+      "Summary": null
+    },
+    {
+      "Root": "Trade360SDK.Common.Entities.Markets.BaseBet",
+      "Kind": "Class",
+      "Project": "Trade360SDK.Common",
+      "Members": 2,
+      "Label": null,
+      "Summary": null
+    },
+    {
+      "Root": "Trade360SDK.Feed.FeedType.IFlow",
+      "Kind": "Interface",
+      "Project": "Trade360SDK.Feed",
+      "Members": 2,
+      "Label": null,
+      "Summary": null
+    },
+    {
+      "Root": "Trade360SDK.SnapshotApi.Entities.Requests.BaseRequest",
+      "Kind": "Class",
+      "Project": "Trade360SDK.SnapshotApi",
+      "Members": 2,
+      "Label": null,
+      "Summary": null
+    }
+  ],
+  "Pages": [
+    {
+      "Path": "index.md",
+      "Title": "lsportsltd/trade360-dotnet-sdk",
+      "Kind": "index",
+      "Quality": 0
+    },
+    {
+      "Path": "architecture.md",
+      "Title": "Architecture",
+      "Kind": "architecture",
+      "Quality": 0
+    },
+    {
+      "Path": "projects/index.md",
+      "Title": "Projects",
+      "Kind": "projects",
+      "Quality": 0
+    },
+    {
+      "Path": "projects/Trade360SDK.CustomersApi.Example.md",
+      "Title": "Trade360SDK.CustomersApi.Example",
+      "Kind": "project",
+      "Quality": 0
+    },
+    {
+      "Path": "projects/Trade360SDK.Feed.Example.md",
+      "Title": "Trade360SDK.Feed.Example",
+      "Kind": "project",
+      "Quality": 0
+    },
+    {
+      "Path": "projects/Trade360SDK.SnapshotApi.Example.md",
+      "Title": "Trade360SDK.SnapshotApi.Example",
+      "Kind": "project",
+      "Quality": 0
+    },
+    {
+      "Path": "projects/Trade360SDK.Common.md",
+      "Title": "Trade360SDK.Common",
+      "Kind": "project",
+      "Quality": 0
+    },
+    {
+      "Path": "projects/Trade360SDK.CustomersApi.md",
+      "Title": "Trade360SDK.CustomersApi",
+      "Kind": "project",
+      "Quality": 0
+    },
+    {
+      "Path": "projects/Trade360SDK.Feed.RabbitMQ.md",
+      "Title": "Trade360SDK.Feed.RabbitMQ",
+      "Kind": "project",
+      "Quality": 0
+    },
+    {
+      "Path": "projects/Trade360SDK.Feed.md",
+      "Title": "Trade360SDK.Feed",
+      "Kind": "project",
+      "Quality": 0
+    },
+    {
+      "Path": "projects/Trade360SDK.Microsoft.DependencyInjection.md",
+      "Title": "Trade360SDK.Microsoft.DependencyInjection",
+      "Kind": "project",
+      "Quality": 0
+    },
+    {
+      "Path": "projects/Trade360SDK.SnapshotApi.md",
+      "Title": "Trade360SDK.SnapshotApi",
+      "Kind": "project",
+      "Quality": 0
+    },
+    {
+      "Path": "families/index.md",
+      "Title": "Component families",
+      "Kind": "families",
+      "Quality": 0
+    },
+    {
+      "Path": "families/IEntityHandler-2.md",
+      "Title": "IEntityHandler\u003CT1, T2\u003E",
+      "Kind": "family",
+      "Quality": 0
+    },
+    {
+      "Path": "families/BaseRequest.md",
+      "Title": "BaseRequest",
+      "Kind": "family",
+      "Quality": 0
+    },
+    {
+      "Path": "families/MessageUpdate.md",
+      "Title": "MessageUpdate",
+      "Kind": "family",
+      "Quality": 0
+    },
+    {
+      "Path": "families/BaseMetadataRequest.md",
+      "Title": "BaseMetadataRequest",
+      "Kind": "family",
+      "Quality": 0
+    },
+    {
+      "Path": "families/BaseHttpClient.md",
+      "Title": "BaseHttpClient",
+      "Kind": "family",
+      "Quality": 0
+    },
+    {
+      "Path": "families/BaseHttpClient-2.md",
+      "Title": "BaseHttpClient",
+      "Kind": "family",
+      "Quality": 0
+    },
+    {
+      "Path": "families/BaseBet.md",
+      "Title": "BaseBet",
+      "Kind": "family",
+      "Quality": 0
+    },
+    {
+      "Path": "families/IFlow.md",
+      "Title": "IFlow",
+      "Kind": "family",
+      "Quality": 0
+    },
+    {
+      "Path": "families/BaseRequest-2.md",
+      "Title": "BaseRequest",
+      "Kind": "family",
+      "Quality": 0
+    },
+    {
+      "Path": "features.md",
+      "Title": "Features",
+      "Kind": "features",
+      "Quality": 0
+    },
+    {
+      "Path": "examples.md",
+      "Title": "Examples",
+      "Kind": "examples",
+      "Quality": 0
+    },
+    {
+      "Path": "api/index.md",
+      "Title": "API reference",
+      "Kind": "api",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Attributes/index.md",
+      "Title": "Trade360SDK.Common.Attributes",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Configuration/index.md",
+      "Title": "Trade360SDK.Common.Configuration",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Enums/index.md",
+      "Title": "Trade360SDK.Common.Entities.Enums",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Fixtures/index.md",
+      "Title": "Trade360SDK.Common.Entities.Fixtures",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Incidents/index.md",
+      "Title": "Trade360SDK.Common.Entities.Incidents",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.KeepAlive/index.md",
+      "Title": "Trade360SDK.Common.Entities.KeepAlive",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Livescore/index.md",
+      "Title": "Trade360SDK.Common.Entities.Livescore",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Markets/index.md",
+      "Title": "Trade360SDK.Common.Entities.Markets",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.MessageTypes/index.md",
+      "Title": "Trade360SDK.Common.Entities.MessageTypes",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.OutrightLeague/index.md",
+      "Title": "Trade360SDK.Common.Entities.OutrightLeague",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.OutrightSport/index.md",
+      "Title": "Trade360SDK.Common.Entities.OutrightSport",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Shared/index.md",
+      "Title": "Trade360SDK.Common.Entities.Shared",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Exceptions/index.md",
+      "Title": "Trade360SDK.Common.Exceptions",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Helpers/index.md",
+      "Title": "Trade360SDK.Common.Helpers",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Models/index.md",
+      "Title": "Trade360SDK.Common.Models",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi/index.md",
+      "Title": "Trade360SDK.CustomersApi",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.Base/index.md",
+      "Title": "Trade360SDK.CustomersApi.Entities.Base",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/index.md",
+      "Title": "Trade360SDK.CustomersApi.Entities.MetadataApi.Requests",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/index.md",
+      "Title": "Trade360SDK.CustomersApi.Entities.MetadataApi.Responses",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Requests/index.md",
+      "Title": "Trade360SDK.CustomersApi.Entities.SubscriptionApi.Requests",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses/index.md",
+      "Title": "Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Example/index.md",
+      "Title": "Trade360SDK.CustomersApi.Example",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Http/index.md",
+      "Title": "Trade360SDK.CustomersApi.Http",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Interfaces/index.md",
+      "Title": "Trade360SDK.CustomersApi.Interfaces",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Mapper/index.md",
+      "Title": "Trade360SDK.CustomersApi.Mapper",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Validators/index.md",
+      "Title": "Trade360SDK.CustomersApi.Validators",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.Configuration/index.md",
+      "Title": "Trade360SDK.Feed.Configuration",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.Converters/index.md",
+      "Title": "Trade360SDK.Feed.Converters",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.Example.Handlers.Inplay/index.md",
+      "Title": "Trade360SDK.Feed.Example.Handlers.Inplay",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.Example.Handlers.Prematch/index.md",
+      "Title": "Trade360SDK.Feed.Example.Handlers.Prematch",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.Example/index.md",
+      "Title": "Trade360SDK.Feed.Example",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.FeedType/index.md",
+      "Title": "Trade360SDK.Feed.FeedType",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed/index.md",
+      "Title": "Trade360SDK.Feed",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.RabbitMQ.Exceptions/index.md",
+      "Title": "Trade360SDK.Feed.RabbitMQ.Exceptions",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.RabbitMQ.Extensions/index.md",
+      "Title": "Trade360SDK.Feed.RabbitMQ.Extensions",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.RabbitMQ/index.md",
+      "Title": "Trade360SDK.Feed.RabbitMQ",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.RabbitMQ.Resolvers/index.md",
+      "Title": "Trade360SDK.Feed.RabbitMQ.Resolvers",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.RabbitMQ.Validators/index.md",
+      "Title": "Trade360SDK.Feed.RabbitMQ.Validators",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Microsoft.DependencyInjection.Extensions/index.md",
+      "Title": "Trade360SDK.Microsoft.DependencyInjection.Extensions",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Requests/index.md",
+      "Title": "Trade360SDK.SnapshotApi.Entities.Requests",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Responses/index.md",
+      "Title": "Trade360SDK.SnapshotApi.Entities.Responses",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Example/index.md",
+      "Title": "Trade360SDK.SnapshotApi.Example",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Extensions/index.md",
+      "Title": "Trade360SDK.SnapshotApi.Extensions",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Http/index.md",
+      "Title": "Trade360SDK.SnapshotApi.Http",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Interfaces/index.md",
+      "Title": "Trade360SDK.SnapshotApi.Interfaces",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Mapper/index.md",
+      "Title": "Trade360SDK.SnapshotApi.Mapper",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi/index.md",
+      "Title": "Trade360SDK.SnapshotApi",
+      "Kind": "namespace",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Attributes/Trade360EntityAttribute.md",
+      "Title": "Trade360EntityAttribute",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Configuration/PackageCredentials.md",
+      "Title": "PackageCredentials",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Configuration/Trade360Settings.md",
+      "Title": "Trade360Settings",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Enums/AgeCategory.md",
+      "Title": "AgeCategory",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Enums/BetStatus.md",
+      "Title": "BetStatus",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Enums/BetStatusId.md",
+      "Title": "BetStatusId",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Enums/ClockStatus.md",
+      "Title": "ClockStatus",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Enums/CompetitionType.md",
+      "Title": "CompetitionType",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Enums/CourtSurface.md",
+      "Title": "CourtSurface",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Enums/DangerIndicatorStatus.md",
+      "Title": "DangerIndicatorStatus",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Enums/DangerIndicatorType.md",
+      "Title": "DangerIndicatorType",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Enums/FixtureStatus.md",
+      "Title": "FixtureStatus",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Enums/FlowType.md",
+      "Title": "FlowType",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Enums/Gender.md",
+      "Title": "Gender",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Enums/IncidentConfirmation.md",
+      "Title": "IncidentConfirmation",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Enums/IncidentType.md",
+      "Title": "IncidentType",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Enums/MarketStatus.md",
+      "Title": "MarketStatus",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Enums/MarketType.md",
+      "Title": "MarketType",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Enums/PackageType.md",
+      "Title": "PackageType",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Enums/ParticipantType.md",
+      "Title": "ParticipantType",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Enums/RefundReason.md",
+      "Title": "RefundReason",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Enums/SettlementType.md",
+      "Title": "SettlementType",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Enums/StatusDescription.md",
+      "Title": "StatusDescription",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Enums/SubscriptionState.md",
+      "Title": "SubscriptionState",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Enums/SubscriptionStatus.md",
+      "Title": "SubscriptionStatus",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Enums/VenueAssignment.md",
+      "Title": "VenueAssignment",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Enums/VenueEnvironment.md",
+      "Title": "VenueEnvironment",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Fixtures/Fixture.md",
+      "Title": "Fixture",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Fixtures/FixtureEvent.md",
+      "Title": "FixtureEvent",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Fixtures/FixturePlayer.md",
+      "Title": "FixturePlayer",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Fixtures/FixtureVenue.md",
+      "Title": "FixtureVenue",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Fixtures/League.md",
+      "Title": "League",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Fixtures/Location.md",
+      "Title": "Location",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Fixtures/Participant.md",
+      "Title": "Participant",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Fixtures/Player.md",
+      "Title": "Player",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Fixtures/PlayerType.md",
+      "Title": "PlayerType",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Fixtures/Sport.md",
+      "Title": "Sport",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Fixtures/UniformColor.md",
+      "Title": "UniformColor",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Incidents/Incident.md",
+      "Title": "Incident",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.KeepAlive/KeepAlive.md",
+      "Title": "KeepAlive",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Livescore/Clock.md",
+      "Title": "Clock",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Livescore/CurrentIncident.md",
+      "Title": "CurrentIncident",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Livescore/DangerIndicator.md",
+      "Title": "DangerIndicator",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Livescore/Incident.md",
+      "Title": "Incident",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Livescore/Livescore.md",
+      "Title": "Livescore",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Livescore/LivescoreEvent.md",
+      "Title": "LivescoreEvent",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Livescore/Period.md",
+      "Title": "Period",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Livescore/Player.md",
+      "Title": "Player",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Livescore/PlayerStatistic.md",
+      "Title": "PlayerStatistic",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Livescore/Players.md",
+      "Title": "Players",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Livescore/Result.md",
+      "Title": "Result",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Livescore/Scoreboard.md",
+      "Title": "Scoreboard",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Livescore/Statistic.md",
+      "Title": "Statistic",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Livescore/StatisticValue.md",
+      "Title": "StatisticValue",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Markets/BaseBet.md",
+      "Title": "BaseBet",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Markets/Bet.md",
+      "Title": "Bet",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Markets/BetPredictionData.md",
+      "Title": "BetPredictionData",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Markets/Market.md",
+      "Title": "Market",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Markets/MarketEvent.md",
+      "Title": "MarketEvent",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Markets/MarketPredictionData.md",
+      "Title": "MarketPredictionData",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Markets/Provider.md",
+      "Title": "Provider",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Markets/ProviderBet.md",
+      "Title": "ProviderBet",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Markets/ProviderMarket.md",
+      "Title": "ProviderMarket",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.MessageTypes/FeedInterruptedDomainEnum.md",
+      "Title": "FeedInterruptedDomainEnum",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.MessageTypes/FixtureMetadataUpdate.md",
+      "Title": "FixtureMetadataUpdate",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.MessageTypes/HeartbeatUpdate.md",
+      "Title": "HeartbeatUpdate",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.MessageTypes/KeepAliveUpdate.md",
+      "Title": "KeepAliveUpdate",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.MessageTypes/LivescoreUpdate.md",
+      "Title": "LivescoreUpdate",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.MessageTypes/MarketUpdate.md",
+      "Title": "MarketUpdate",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.MessageTypes/MessageUpdate.md",
+      "Title": "MessageUpdate",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.MessageTypes/OutrightFixtureMarketUpdate.md",
+      "Title": "OutrightFixtureMarketUpdate",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.MessageTypes/OutrightFixtureUpdate.md",
+      "Title": "OutrightFixtureUpdate",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.MessageTypes/OutrightLeagueMarketUpdate.md",
+      "Title": "OutrightLeagueMarketUpdate",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.MessageTypes/OutrightLeagueSettlementUpdate.md",
+      "Title": "OutrightLeagueSettlementUpdate",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.MessageTypes/OutrightLeagueUpdate.md",
+      "Title": "OutrightLeagueUpdate",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.MessageTypes/OutrightScoreUpdate.md",
+      "Title": "OutrightScoreUpdate",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.MessageTypes/OutrightSettlementsUpdate.md",
+      "Title": "OutrightSettlementsUpdate",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.MessageTypes/SettlementUpdate.md",
+      "Title": "SettlementUpdate",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.OutrightLeague/MarketLeague.md",
+      "Title": "MarketLeague",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.OutrightLeague/OutrightLeagueCompetitionWrapper-1.md",
+      "Title": "OutrightLeagueCompetitionWrapper\u003CT\u003E",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.OutrightLeague/OutrightLeagueEvent.md",
+      "Title": "OutrightLeagueEvent",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.OutrightLeague/OutrightLeagueEventsWrapper-1.md",
+      "Title": "OutrightLeagueEventsWrapper\u003CT\u003E",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.OutrightLeague/OutrightLeagueFixture.md",
+      "Title": "OutrightLeagueFixture",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.OutrightLeague/OutrightLeagueMarket.md",
+      "Title": "OutrightLeagueMarket",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.OutrightLeague/OutrightLeagueMarketCompetitionWrapper-1.md",
+      "Title": "OutrightLeagueMarketCompetitionWrapper\u003CT\u003E",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.OutrightLeague/OutrightLeagueMarketEvent.md",
+      "Title": "OutrightLeagueMarketEvent",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.OutrightSport/OutrightCompetition-1.md",
+      "Title": "OutrightCompetition\u003CT\u003E",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.OutrightSport/OutrightFixture.md",
+      "Title": "OutrightFixture",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.OutrightSport/OutrightFixtureEvent.md",
+      "Title": "OutrightFixtureEvent",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.OutrightSport/OutrightFixtureParticipant.md",
+      "Title": "OutrightFixtureParticipant",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.OutrightSport/OutrightLivescoreScore.md",
+      "Title": "OutrightLivescoreScore",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.OutrightSport/OutrightParticipantResult.md",
+      "Title": "OutrightParticipantResult",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.OutrightSport/OutrightScoreEvent.md",
+      "Title": "OutrightScoreEvent",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Shared/IdNamePair.md",
+      "Title": "IdNamePair",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Shared/NameValuePair.md",
+      "Title": "NameValuePair",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Entities.Shared/Subscription.md",
+      "Title": "Subscription",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Exceptions/Trade360Exception.md",
+      "Title": "Trade360Exception",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Helpers/Trade360AttributeHelper.md",
+      "Title": "Trade360AttributeHelper",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Models/MessageHeader.md",
+      "Title": "MessageHeader",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Models/TransportMessageHeaders.md",
+      "Title": "TransportMessageHeaders",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Common.Models/WrappedMessage.md",
+      "Title": "WrappedMessage",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi/CustomersApiFactory.md",
+      "Title": "CustomersApiFactory",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.Base/BaseRequest.md",
+      "Title": "BaseRequest",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.Base/BaseResponse-1.md",
+      "Title": "BaseResponse\u003CT\u003E",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.Base/Error.md",
+      "Title": "Error",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.Base/HeaderResponse.md",
+      "Title": "HeaderResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/BaseMetadataRequest.md",
+      "Title": "BaseMetadataRequest",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/CityFilter.md",
+      "Title": "CityFilter",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/CityFilterDto.md",
+      "Title": "CityFilterDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetCitiesRequest.md",
+      "Title": "GetCitiesRequest",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetCitiesRequestDto.md",
+      "Title": "GetCitiesRequestDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetCompetitionsRequest.md",
+      "Title": "GetCompetitionsRequest",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetCompetitionsRequestDto.md",
+      "Title": "GetCompetitionsRequestDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetFixtureMetadataRequest.md",
+      "Title": "GetFixtureMetadataRequest",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetFixtureMetadataRequestDto.md",
+      "Title": "GetFixtureMetadataRequestDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetIncidentsRequest.md",
+      "Title": "GetIncidentsRequest",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetIncidentsRequestDto.md",
+      "Title": "GetIncidentsRequestDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetLeaguesRequest.md",
+      "Title": "GetLeaguesRequest",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetLeaguesRequestDto.md",
+      "Title": "GetLeaguesRequestDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetMarketsRequest.md",
+      "Title": "GetMarketsRequest",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetMarketsRequestDto.md",
+      "Title": "GetMarketsRequestDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetParticipantsRequest.md",
+      "Title": "GetParticipantsRequest",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetParticipantsRequestDto.md",
+      "Title": "GetParticipantsRequestDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetSeasonsRequest.md",
+      "Title": "GetSeasonsRequest",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetSeasonsRequestDto.md",
+      "Title": "GetSeasonsRequestDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetStatesRequest.md",
+      "Title": "GetStatesRequest",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetStatesRequestDto.md",
+      "Title": "GetStatesRequestDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetToursRequest.md",
+      "Title": "GetToursRequest",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetToursRequestDto.md",
+      "Title": "GetToursRequestDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetTranslationsRequest.md",
+      "Title": "GetTranslationsRequest",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetTranslationsRequestDto.md",
+      "Title": "GetTranslationsRequestDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetVenuesRequest.md",
+      "Title": "GetVenuesRequest",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetVenuesRequestDto.md",
+      "Title": "GetVenuesRequestDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/IncidentFilter.md",
+      "Title": "IncidentFilter",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/IncidentFilterDto.md",
+      "Title": "IncidentFilterDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/ParticipantFilter.md",
+      "Title": "ParticipantFilter",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/ParticipantFilterDto.md",
+      "Title": "ParticipantFilterDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/StateFilter.md",
+      "Title": "StateFilter",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/StateFilterDto.md",
+      "Title": "StateFilterDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/VenueFilter.md",
+      "Title": "VenueFilter",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/VenueFilterDto.md",
+      "Title": "VenueFilterDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/City.md",
+      "Title": "City",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/Competition.md",
+      "Title": "Competition",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/CompetitionCollectionResponse.md",
+      "Title": "CompetitionCollectionResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/GetCitiesResponse.md",
+      "Title": "GetCitiesResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/GetDistributionStatusResponse.md",
+      "Title": "GetDistributionStatusResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/GetFixtureMetadataCollectionResponse.md",
+      "Title": "GetFixtureMetadataCollectionResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/GetIncidentsResponse.md",
+      "Title": "GetIncidentsResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/GetParticipantsResponse.md",
+      "Title": "GetParticipantsResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/GetSeasonsResponse.md",
+      "Title": "GetSeasonsResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/GetStatesResponse.md",
+      "Title": "GetStatesResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/GetToursResponse.md",
+      "Title": "GetToursResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/GetVenuesResponse.md",
+      "Title": "GetVenuesResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/League.md",
+      "Title": "League",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/LeaguesCollectionResponse.md",
+      "Title": "LeaguesCollectionResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/LocalizedValue.md",
+      "Title": "LocalizedValue",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/Location.md",
+      "Title": "Location",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/LocationsCollectionResponse.md",
+      "Title": "LocationsCollectionResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/Market.md",
+      "Title": "Market",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/MarketsCollectionResponse.md",
+      "Title": "MarketsCollectionResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/Participant.md",
+      "Title": "Participant",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/ParticipantInfo.md",
+      "Title": "ParticipantInfo",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/Season.md",
+      "Title": "Season",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/Sport.md",
+      "Title": "Sport",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/SportsCollectionResponse.md",
+      "Title": "SportsCollectionResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/StartDistributionResponse.md",
+      "Title": "StartDistributionResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/State.md",
+      "Title": "State",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/StopDistributionResponse.md",
+      "Title": "StopDistributionResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/SubscribedFixture.md",
+      "Title": "SubscribedFixture",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/Tour.md",
+      "Title": "Tour",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/TranslationResponse.md",
+      "Title": "TranslationResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/Venue.md",
+      "Title": "Venue",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Requests/ChangeManualSuspensionRequest.md",
+      "Title": "ChangeManualSuspensionRequest",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Requests/ChangeManualSuspensionRequestDto.md",
+      "Title": "ChangeManualSuspensionRequestDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Requests/CompetitionSubscription.md",
+      "Title": "CompetitionSubscription",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Requests/CompetitionSubscriptionRequest.md",
+      "Title": "CompetitionSubscriptionRequest",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Requests/CompetitionSubscriptionRequestDto.md",
+      "Title": "CompetitionSubscriptionRequestDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Requests/FixtureSubscriptionRequest.md",
+      "Title": "FixtureSubscriptionRequest",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Requests/FixtureSubscriptionRequestDto.md",
+      "Title": "FixtureSubscriptionRequestDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Requests/GetFixtureScheduleRequest.md",
+      "Title": "GetFixtureScheduleRequest",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Requests/GetFixtureScheduleRequestDto.md",
+      "Title": "GetFixtureScheduleRequestDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Requests/GetSubscriptionRequest.md",
+      "Title": "GetSubscriptionRequest",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Requests/GetSubscriptionRequestDto.md",
+      "Title": "GetSubscriptionRequestDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Requests/LeagueSubscription.md",
+      "Title": "LeagueSubscription",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Requests/LeagueSubscriptionRequest.md",
+      "Title": "LeagueSubscriptionRequest",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Requests/LeagueSubscriptionRequestDto.md",
+      "Title": "LeagueSubscriptionRequestDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Requests/Suspension.md",
+      "Title": "Suspension",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses/ChangeManualSuspensionResponse.md",
+      "Title": "ChangeManualSuspensionResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses/CompetitionSubscriptionCollectionResponse.md",
+      "Title": "CompetitionSubscriptionCollectionResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses/CompetitionSubscriptionResponse.md",
+      "Title": "CompetitionSubscriptionResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses/FixtureSchedule.md",
+      "Title": "FixtureSchedule",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses/FixtureScheduleCollectionResponse.md",
+      "Title": "FixtureScheduleCollectionResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses/FixtureSubscription.md",
+      "Title": "FixtureSubscription",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses/FixtureSubscriptionCollectionResponse.md",
+      "Title": "FixtureSubscriptionCollectionResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses/GetManualSuspensionResponse.md",
+      "Title": "GetManualSuspensionResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses/GetSubscriptionResponse.md",
+      "Title": "GetSubscriptionResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses/LeagueSubscriptionCollectionResponse.md",
+      "Title": "LeagueSubscriptionCollectionResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses/LeagueSubscriptionResponse.md",
+      "Title": "LeagueSubscriptionResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses/PackageQuotaResponse.md",
+      "Title": "PackageQuotaResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses/ParticipantSchedule.md",
+      "Title": "ParticipantSchedule",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses/SuspendedMarket.md",
+      "Title": "SuspendedMarket",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses/Suspension.md",
+      "Title": "Suspension",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses/SuspensionChangeResponse.md",
+      "Title": "SuspensionChangeResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Example/SampleService.md",
+      "Title": "SampleService",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Http/BaseHttpClient.md",
+      "Title": "BaseHttpClient",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Interfaces/ICustomersApiFactory.md",
+      "Title": "ICustomersApiFactory",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Interfaces/IMetadataHttpClient.md",
+      "Title": "IMetadataHttpClient",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Interfaces/IPackageDistributionHttpClient.md",
+      "Title": "IPackageDistributionHttpClient",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Interfaces/ISubscriptionHttpClient.md",
+      "Title": "ISubscriptionHttpClient",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Mapper/CustomersApiMapper.md",
+      "Title": "CustomersApiMapper",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi/MetadataHttpClient.md",
+      "Title": "MetadataHttpClient",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi/PackageDistributionHttpClient.md",
+      "Title": "PackageDistributionHttpClient",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi/SubscriptionHttpClient.md",
+      "Title": "SubscriptionHttpClient",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.CustomersApi.Validators/GetTranslationsRequestValidator.md",
+      "Title": "GetTranslationsRequestValidator",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.Configuration/RmqConnectionSettings.md",
+      "Title": "RmqConnectionSettings",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.Converters/JsonWrappedMessageObjectConverter.md",
+      "Title": "JsonWrappedMessageObjectConverter",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.Example.Handlers.Inplay/OutrightLeagueSettlementsUpdateHandlerInplay.md",
+      "Title": "OutrightLeagueSettlementsUpdateHandlerInplay",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.Example.Handlers.Prematch/OutrightLeagueSettlementsUpdateHandlerPrematch.md",
+      "Title": "OutrightLeagueSettlementsUpdateHandlerPrematch",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.Example/SampleService.md",
+      "Title": "SampleService",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.Example/ServiceCollectionExtensions.md",
+      "Title": "ServiceCollectionExtensions",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.FeedType/IFlow.md",
+      "Title": "IFlow",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.FeedType/InPlay.md",
+      "Title": "InPlay",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.FeedType/PreMatch.md",
+      "Title": "PreMatch",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed/IEntityHandler-2.md",
+      "Title": "IEntityHandler\u003CT1, T2\u003E",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed/IFeed.md",
+      "Title": "IFeed",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed/IFeedFactory.md",
+      "Title": "IFeedFactory",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.RabbitMQ.Exceptions/RabbitMqFeedException.md",
+      "Title": "RabbitMqFeedException",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.RabbitMQ.Extensions/FeedServiceCollectionExtensions.md",
+      "Title": "FeedServiceCollectionExtensions",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.RabbitMQ/RabbitMqFeed.md",
+      "Title": "RabbitMqFeed",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.RabbitMQ/RabbitMqFeedFactory.md",
+      "Title": "RabbitMqFeedFactory",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.RabbitMQ.Resolvers/IMessageProcessor.md",
+      "Title": "IMessageProcessor",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.RabbitMQ.Resolvers/IMessageProcessorContainer.md",
+      "Title": "IMessageProcessorContainer",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.RabbitMQ.Resolvers/MessageProcessor-2.md",
+      "Title": "MessageProcessor\u003CT1, T2\u003E",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.RabbitMQ.Resolvers/MessageProcessorContainer-1.md",
+      "Title": "MessageProcessorContainer\u003CT\u003E",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Feed.RabbitMQ.Validators/RmqConnectionSettingsValidator.md",
+      "Title": "RmqConnectionSettingsValidator",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.Microsoft.DependencyInjection.Extensions/ServiceCollectionExtensions.md",
+      "Title": "ServiceCollectionExtensions",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Requests/BaseOutrightRequest.md",
+      "Title": "BaseOutrightRequest",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Requests/BaseRequest.md",
+      "Title": "BaseRequest",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Requests/BaseStandardRequest.md",
+      "Title": "BaseStandardRequest",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Requests/GetFixturesRequestDto.md",
+      "Title": "GetFixturesRequestDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Requests/GetLivescoreRequestDto.md",
+      "Title": "GetLivescoreRequestDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Requests/GetMarketRequestDto.md",
+      "Title": "GetMarketRequestDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Requests/GetOutrightFixturesRequestDto.md",
+      "Title": "GetOutrightFixturesRequestDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Requests/GetOutrightLivescoreRequestDto.md",
+      "Title": "GetOutrightLivescoreRequestDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Requests/GetOutrightMarketsRequestDto.md",
+      "Title": "GetOutrightMarketsRequestDto",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Responses/CompetitionResponse.md",
+      "Title": "CompetitionResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Responses/GetEventsResponse.md",
+      "Title": "GetEventsResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Responses/GetLiveScoreResponse.md",
+      "Title": "GetLiveScoreResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Responses/GetOutrightEventsResponse.md",
+      "Title": "GetOutrightEventsResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Responses/GetOutrightFixtureResponse.md",
+      "Title": "GetOutrightFixtureResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Responses/GetOutrightLeagueEventsResponse.md",
+      "Title": "GetOutrightLeagueEventsResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Responses/GetOutrightLeaguesFixturesResponse.md",
+      "Title": "GetOutrightLeaguesFixturesResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Responses/GetOutrightLeaguesMarketsResponse.md",
+      "Title": "GetOutrightLeaguesMarketsResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Responses/GetOutrightLivescoreResponse.md",
+      "Title": "GetOutrightLivescoreResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Responses/GetOutrightMarketsResponse.md",
+      "Title": "GetOutrightMarketsResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Responses/OutrightEventResponse.md",
+      "Title": "OutrightEventResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Responses/OutrightFixtureSnapshotResponse.md",
+      "Title": "OutrightFixtureSnapshotResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Responses/OutrightLeagueFixtureSnapshotResponse.md",
+      "Title": "OutrightLeagueFixtureSnapshotResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Responses/OutrightMarketResponse.md",
+      "Title": "OutrightMarketResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Responses/OutrightMarketsResponse.md",
+      "Title": "OutrightMarketsResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Responses/OutrightScoreEventResponse.md",
+      "Title": "OutrightScoreEventResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Responses/SnapshotOutrightCompetitionsResponse.md",
+      "Title": "SnapshotOutrightCompetitionsResponse",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Entities.Responses/SnapshotOutrightFixtureEvent.md",
+      "Title": "SnapshotOutrightFixtureEvent",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Example/SampleService.md",
+      "Title": "SampleService",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Extensions/ServiceCollectionExtensions.md",
+      "Title": "ServiceCollectionExtensions",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Http/BaseHttpClient.md",
+      "Title": "BaseHttpClient",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Http/BaseResponse-1.md",
+      "Title": "BaseResponse\u003CT\u003E",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Interfaces/ISnapshotInplayApiClient.md",
+      "Title": "ISnapshotInplayApiClient",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Interfaces/ISnapshotPrematchApiClient.md",
+      "Title": "ISnapshotPrematchApiClient",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi.Mapper/SnapshotApiMapper.md",
+      "Title": "SnapshotApiMapper",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi/SnapshotInplayApiClient.md",
+      "Title": "SnapshotInplayApiClient",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "api/Trade360SDK.SnapshotApi/SnapshotPrematchApiClient.md",
+      "Title": "SnapshotPrematchApiClient",
+      "Kind": "type",
+      "Quality": 0
+    },
+    {
+      "Path": "quality.md",
+      "Title": "Quality report",
+      "Kind": "quality",
+      "Quality": 0
+    }
+  ],
+  "PendingSections": [
+    "features"
+  ],
+  "TypePagesCapped": 0,
+  "BrokenLinks": [],
+  "Checkpoints": 0,
+  "Ai": null,
+  "Grounding": null,
+  "DiagramProblems": [],
+  "Translation": null,
+  "Exports": null,
+  "Stack": ".NET",
+  "Languages": {
+    "C#": 487
+  },
+  "Delivery": {
+    "Branch": null,
+    "PullRequestUrl": null,
+    "PullRequestNumber": 0,
+    "Status": null,
+    "Folder": null,
+    "Commits": 0,
+    "KeptHandWritten": [],
+    "Superseded": [],
+    "Error": null
+  }
+}
