@@ -3,6 +3,31 @@
 
 Interface [`IFlow`](../api/Trade360SDK.Feed.FeedType/IFlow.md) in [Trade360SDK.Feed](../projects/Trade360SDK.Feed.md), with 2 types that implement or derive from it.
 
+## How this family works
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+[`IFlow`](../api/Trade360SDK.Feed.FeedType/IFlow.md) is a marker interface that groups flow types used by the feed processing pipeline; it guarantees that a type can be passed to components expecting a flow without requiring any specific members.
+
+### Variants
+
+| Type | Differs by | Use when |
+|---|---|---|
+| [`Trade360SDK.Feed.FeedType.InPlay`](../api/Trade360SDK.Feed.FeedType/InPlay.md) | represents live‑in‑play market data flow | processing events that occur while a match is ongoing |
+| [`Trade360SDK.Feed.FeedType.PreMatch`](../api/Trade360SDK.Feed.FeedType/PreMatch.md) | represents pre‑match market data flow | processing events that occur before a match starts |
+
+### Adding a variant
+
+To add a new flow, create a public class in the `Trade360SDK.Feed.FeedType` namespace that implements [`IFlow`](../api/Trade360SDK.Feed.FeedType/IFlow.md). No members need to be overridden because [`IFlow`](../api/Trade360SDK.Feed.FeedType/IFlow.md) is empty; you may add flow‑specific properties or methods as needed.
+
+### Creating and registering
+
+The library does not register concrete [`IFlow`](../api/Trade360SDK.Feed.FeedType/IFlow.md) implementations in DI; they are instantiated directly by the consuming code (e.g., [`IEntityHandler`](../api/Trade360SDK.Feed/IEntityHandler-2.md) or [`MessageProcessor`](../api/Trade360SDK.Feed.RabbitMQ.Resolvers/MessageProcessor-2.md)). If you need DI, register your new class with the container as [`IFlow`](../api/Trade360SDK.Feed.FeedType/IFlow.md) or as its concrete type.
+
+**Pitfalls**
+
+- Because [`IFlow`](../api/Trade360SDK.Feed.FeedType/IFlow.md) has no members, compile‑time safety relies on the correct concrete type being used; passing the wrong flow (e.g., [`PreMatch`](../api/Trade360SDK.Feed.FeedType/PreMatch.md) where [`InPlay`](../api/Trade360SDK.Feed.FeedType/InPlay.md) is required) will not be caught until runtime logic fails.
+
 ```mermaid
 flowchart BT
   t1667[/"IFlow"/]

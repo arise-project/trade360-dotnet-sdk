@@ -7,6 +7,29 @@ Namespace: [`Trade360SDK.Feed.RabbitMQ.Resolvers`](index.md) · Project: [Trade3
 public class MessageProcessor<TType, TFlow> : IMessageProcessor where TFlow : IFlow where TType : class
 ```
 
+## Overview
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+Processes incoming RabbitMQ messages by deserializing the payload into a concrete type and delegating handling to an [`IEntityHandler`](../Trade360SDK.Feed/IEntityHandler-2.md) implementation, enabling type‑safe flow processing.
+
+**Responsibilities**
+
+- Resolve the appropriate [`IEntityHandler<TType,TFlow>`](../Trade360SDK.Feed/IEntityHandler-2.md) from the service provider
+- Deserialize the message body JSON into `TType`
+- Log deserialization failures without interrupting processing
+- Invoke the handler’s `ProcessAsync` with transport headers, message header, and deserialized payload
+- Expose the runtime types of `TType` and `TFlow` for reflection or diagnostics
+
+**Key members**
+
+- `ProcessAsync`: Deserializes the message body and forwards it to the resolved [`IEntityHandler<TType,TFlow>`](../Trade360SDK.Feed/IEntityHandler-2.md)
+- `GetTypeOfTFlow`: Returns the concrete `TFlow` type used by this processor
+- `GetTypeOfTType`: Returns the concrete `TType` type used by this processor
+- `MessageProcessor(IServiceProvider serviceProvider, ILoggerFactory loggerFactory)`: Constructs the processor, storing the service provider and creating a logger
+
+**Works with:** [`IMessageProcessor`](IMessageProcessor.md), [`IFlow`](../Trade360SDK.Feed.FeedType/IFlow.md), [`IEntityHandler<TType,TFlow>`](../Trade360SDK.Feed/IEntityHandler-2.md), `IServiceProvider`, `ILoggerFactory`, `ILogger`, [`TransportMessageHeaders`](../Trade360SDK.Common.Models/TransportMessageHeaders.md), [`MessageHeader`](../Trade360SDK.Common.Models/MessageHeader.md), `JsonSerializer`
+
 **Inherits / implements:** [`IMessageProcessor`](IMessageProcessor.md)
 
 ## Constructors

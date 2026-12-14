@@ -3,6 +3,31 @@
 
 Class [`BaseHttpClient`](../api/Trade360SDK.SnapshotApi.Http/BaseHttpClient.md) in [Trade360SDK.SnapshotApi](../projects/Trade360SDK.SnapshotApi.md), with 2 types that implement or derive from it.
 
+## How this family works
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+BaseHttpClient abstracts the HTTP plumbing for snapshot endpoints: it creates a configured HttpClient, injects package credentials into every request, and exposes a generic `PostEntityAsync` helper that serializes a `BaseRequest` and deserialises the JSON response. The family exists so each concrete client can target a specific snapshot segment (prematch or in‑play) while reusing the shared authentication and request‑building logic.
+
+### Variants
+
+| Type | Differs by | Use when |
+|---|---|---|
+| [`SnapshotPrematchApiClient`](../api/Trade360SDK.SnapshotApi/SnapshotPrematchApiClient.md) | uses `settings.Value.PrematchPackageCredentials` and prefixes all URIs with "Prematch/"; request/response DTOs map to prematch‑specific models. | access to prematch fixture, score and market data is required. |
+| [`SnapshotInplayApiClient`](../api/Trade360SDK.SnapshotApi/SnapshotInplayApiClient.md) | uses `settings.Value.InplayPackageCredentials` and prefixes all URIs with "Inplay/"; request/response DTOs map to in‑play‑specific models. | access to live (in‑play) fixture, score and market data is required. |
+
+### Adding a variant
+
+Create a new class that derives from `BaseHttpClient`, pass the appropriate [`PackageCredentials`](../api/Trade360SDK.Common.Configuration/PackageCredentials.md) to the base constructor, and implement an interface (or expose methods) that call `PostEntityAsync` with the endpoint prefix for the new snapshot segment. No abstract members need overriding; only the constructor and endpoint‑specific methods are added.
+
+### Creating and registering
+
+The base class itself is not registered directly.
+
+**Pitfalls**
+
+- Package credentials are injected at construction time; changing credentials at runtime requires creating a new client instance.
+
 ```mermaid
 flowchart BT
   t1899["BaseHttpClient"]

@@ -7,6 +7,33 @@
 | Kind | Library |
 | Target frameworks | netstandard2.1 |
 
+## Overview
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+Provides the core feed infrastructure for handling market‑data streams, converting messages, and managing RabbitMQ connections. Use it when building applications that ingest, process, or forward feed data via the Trade360 platform.
+
+**Responsibilities**
+
+- Define generic entity handling through [`IEntityHandler<TType,TFlow>`](../api/Trade360SDK.Feed/IEntityHandler-2.md)
+- Represent feed lifecycle with [`IFeed`](../api/Trade360SDK.Feed/IFeed.md) and [`IFeedFactory`](../api/Trade360SDK.Feed/IFeedFactory.md)
+- Encapsulate RabbitMQ connection parameters in [`RmqConnectionSettings`](../api/Trade360SDK.Feed.Configuration/RmqConnectionSettings.md)
+- Convert JSON‑wrapped messages via [`JsonWrappedMessageObjectConverter`](../api/Trade360SDK.Feed.Converters/JsonWrappedMessageObjectConverter.md)
+- Model specific data flows such as [`InPlay`](../api/Trade360SDK.Feed.FeedType/InPlay.md) and [`PreMatch`](../api/Trade360SDK.Feed.FeedType/PreMatch.md)
+
+**Key types**
+
+- [`IEntityHandler<TType,TFlow>`](../api/Trade360SDK.Feed/IEntityHandler-2.md): Generic handler for entities of type TType within a specific IFlow
+- [`RmqConnectionSettings`](../api/Trade360SDK.Feed.Configuration/RmqConnectionSettings.md): Holds RabbitMQ host, port, credentials, and other connection options
+- [`IFlow`](../api/Trade360SDK.Feed.FeedType/IFlow.md): Marker interface for a data‑flow context used by handlers
+- [`IFeed`](../api/Trade360SDK.Feed/IFeed.md): Disposable feed instance that can be started and stopped
+- [`IFeedFactory`](../api/Trade360SDK.Feed/IFeedFactory.md): Creates IFeed instances based on configuration and flow type
+- [`JsonWrappedMessageObjectConverter`](../api/Trade360SDK.Feed.Converters/JsonWrappedMessageObjectConverter.md): Serializes and deserializes messages wrapped in a JSON envelope
+- [`InPlay`](../api/Trade360SDK.Feed.FeedType/InPlay.md): Concrete IFlow implementation for live in‑play market data
+- [`PreMatch`](../api/Trade360SDK.Feed.FeedType/PreMatch.md): Concrete IFlow implementation for pre‑match market data
+
+Depends on `Trade360SDK.Common` for shared utilities and types.
+
 ## Depends on
 
 - [Trade360SDK.Common](Trade360SDK.Common.md)

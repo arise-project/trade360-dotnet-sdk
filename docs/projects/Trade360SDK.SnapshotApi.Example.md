@@ -7,6 +7,26 @@
 | Kind | App |
 | Target frameworks | net6.0 |
 
+## Overview
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+Provides a runnable example that demonstrates how to use the Trade360SDK.SnapshotApi library in a .NET 6 console host. Use it when you need a reference implementation or quick test harness for the Snapshot API.
+
+**Responsibilities**
+
+- Configure and start a generic host
+- Register the Snapshot API client services
+- Run sample API calls against the Snapshot endpoint
+- Log results to the console
+- Handle graceful shutdown
+
+**Key types**
+
+- `SampleService`: Implements IHostedService to execute the example logic when the host starts
+
+Depends on Trade360SDK.SnapshotApi for the API client and on Microsoft.Extensions.Hosting / Abstractions to provide the generic host and IHostedService infrastructure.
+
 ## Depends on
 
 - [Trade360SDK.SnapshotApi](Trade360SDK.SnapshotApi.md)

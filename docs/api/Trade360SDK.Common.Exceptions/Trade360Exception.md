@@ -7,6 +7,28 @@ Namespace: [`Trade360SDK.Common.Exceptions`](index.md) · Project: [Trade360SDK.
 public class Trade360Exception : Exception
 ```
 
+## Overview
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+Represents errors returned from Trade360 services, optionally carrying a collection of error details.
+
+**Responsibilities**
+
+- Store a collection of error messages
+- Expose the error collection through `Errors`
+- Provide a formatted message via the overridden `Message` property
+- Support inner exceptions for richer context
+
+**Key members**
+
+- `Trade360Exception(IEnumerable<string?>?)`: Creates an exception with a list of error messages
+- `Trade360Exception(string, Exception)`: Creates an exception with a custom message and inner exception
+- `Trade360Exception(string, IEnumerable<string?>?)`: Creates an exception with a custom message and error list
+- `Trade360Exception(string, string)`: Creates an exception with a custom message and raw error response
+- `Errors`: Gets the stored error messages
+- `Message`: Overrides `Exception.Message` to include custom information
+
 ## Constructors
 
 ### Trade360Exception constructor

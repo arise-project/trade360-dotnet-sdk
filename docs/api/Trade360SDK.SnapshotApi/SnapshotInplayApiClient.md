@@ -11,6 +11,8 @@ public class SnapshotInplayApiClient : BaseHttpClient, ISnapshotInplayApiClient
 
 **Component family:** [`BaseHttpClient`](../../families/BaseHttpClient.md)
 
+**In the [BaseHttpClient family](../../families/BaseHttpClient.md):** uses `settings.Value.InplayPackageCredentials` and prefixes all URIs with "Inplay/"; request/response DTOs map to in‑play‑specific models. Use it when access to live (in‑play) fixture, score and market data is required.
+
 ## Constructors
 
 ### SnapshotInplayApiClient constructor

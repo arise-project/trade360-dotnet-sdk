@@ -7,6 +7,24 @@ Namespace: [`Trade360SDK.CustomersApi.Interfaces`](index.md) · Project: [Trade3
 public interface IPackageDistributionHttpClient
 ```
 
+## Overview
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+Defines HTTP operations for managing package distribution lifecycle.
+
+**Responsibilities**
+
+- Retrieve current distribution status
+- Start a new distribution
+- Stop an ongoing distribution
+
+**Key members**
+
+- `GetDistributionStatusAsync`: Gets the distribution status
+- `StartDistributionAsync`: Initiates a distribution
+- `StopDistributionAsync`: Terminates a distribution
+
 **Derived:** [`PackageDistributionHttpClient`](../Trade360SDK.CustomersApi/PackageDistributionHttpClient.md)
 
 ## Methods

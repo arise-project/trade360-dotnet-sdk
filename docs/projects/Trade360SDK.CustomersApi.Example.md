@@ -7,6 +7,27 @@
 | Kind | App |
 | Target frameworks | net6.0 |
 
+## Overview
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+The Trade360SDK.CustomersApi.Example project provides a runnable example of a background service that interacts with the Customers API. Use it when you need a reference implementation of an `IHostedService` in a .NET 6 host application.
+
+**Responsibilities**
+
+- Initialize the Customers API client
+- Start the example background processing
+- Stop the processing gracefully
+- Log service lifecycle events
+- Resolve required services through dependency injection
+
+**Key types**
+
+- `SampleService`: Concrete `IHostedService` implementation that contains the example startup and shutdown logic
+- `IHostedService`: Interface from Microsoft.Extensions.Hosting that defines the contract for hosted background services
+
+It depends on `Trade360SDK.Common` for shared models and utilities, and on `Trade360SDK.Microsoft.DependencyInjection` to configure services via the built‑in DI container. The `Microsoft.Extensions.Hosting` packages provide the hosting and `IHostedService` infrastructure.
+
 ## Depends on
 
 - [Trade360SDK.Common](Trade360SDK.Common.md)

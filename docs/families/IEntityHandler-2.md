@@ -3,6 +3,40 @@
 
 Interface [`IEntityHandler<T1, T2>`](../api/Trade360SDK.Feed/IEntityHandler-2.md) in [Trade360SDK.Feed](../projects/Trade360SDK.Feed.md), with 22 types that implement or derive from it.
 
+## How this family works
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+The [`IEntityHandler<TType,TFlow>`](../api/Trade360SDK.Feed/IEntityHandler-2.md) interface defines a single async method `ProcessAsync` that receives a transport header, a message header, and a domain entity. Implementations handle one specific entity type for a specific feed flow (e.g., [`InPlay`](../api/Trade360SDK.Feed.FeedType/InPlay.md) or `Prematch`). The family provides a plug‑in point for each distinct feed message so the SDK can route messages to the correct handler without hard‑coded switches.
+
+### Variants
+
+| Type | Differs by | Use when |
+|---|---|---|
+| `HeartbeatHandlerInplay` | handles [`HeartbeatUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/HeartbeatUpdate.md) entities for the [`InPlay`](../api/Trade360SDK.Feed.FeedType/InPlay.md) flow | processing heartbeat messages while the market is live |
+| `HeartbeatHandlerPrematch` | handles [`HeartbeatUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/HeartbeatUpdate.md) entities for the `Prematch` flow | processing heartbeat messages before the market opens |
+| `OutrightLeagueMarketsUpdateHandlerInplay` | handles [`OutrightLeagueMarketUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/OutrightLeagueMarketUpdate.md) for [`InPlay`](../api/Trade360SDK.Feed.FeedType/InPlay.md) | updating outright league market data while live |
+| `OutrightLeagueMarketsUpdateHandlerPrematch` | handles [`OutrightLeagueMarketUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/OutrightLeagueMarketUpdate.md) for `Prematch` | updating outright league market data before play |
+| [`OutrightLeagueSettlementsUpdateHandlerInplay`](../api/Trade360SDK.Feed.Example.Handlers.Inplay/OutrightLeagueSettlementsUpdateHandlerInplay.md) | handles [`OutrightLeagueSettlementUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/OutrightLeagueSettlementUpdate.md) for [`InPlay`](../api/Trade360SDK.Feed.FeedType/InPlay.md) | processing league settlement information during live feed |
+| [`OutrightLeagueSettlementsUpdateHandlerPrematch`](../api/Trade360SDK.Feed.Example.Handlers.Prematch/OutrightLeagueSettlementsUpdateHandlerPrematch.md) | handles [`OutrightLeagueSettlementUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/OutrightLeagueSettlementUpdate.md) for `Prematch` | processing league settlement information before play |
+| `OutrightLeagueUpdateHandlerInplay` | handles OutrightLeagueUpdate for [`InPlay`](../api/Trade360SDK.Feed.FeedType/InPlay.md) | updating outright league details while live |
+| `OutrightLeagueUpdateHandlerPrematch` | handles OutrightLeagueUpdate for `Prematch` | updating outright league details before play |
+| `SettlementUpdateHandlerInplay` | handles SettlementUpdate for [`InPlay`](../api/Trade360SDK.Feed.FeedType/InPlay.md) | processing settlement information while live |
+| `SettlementUpdateHandlerPrematch` | handles SettlementUpdate for `Prematch` | processing settlement information before the match |
+
+### Adding a variant
+
+Create a new handler by implementing IEntityHandler&lt;YourEntity, YourFlow&gt; (or inheriting from an existing handler) and providing a concrete `ProcessAsync` that processes the entity. No additional base class is required; the SDK discovers implementations via DI registration or assembly scanning.
+
+### Creating and registering
+
+Handlers are registered with the DI container (e.g., services.AddTransient&lt;IEntityHandler&lt;,&gt;, YourHandler&gt;()) or discovered automatically by scanning the `Trade360SDK.Feed.Example` assembly. The container resolves the correct generic [`IEntityHandler<TType,TFlow>`](../api/Trade360SDK.Feed/IEntityHandler-2.md) at runtime based on the incoming message type and flow.
+
+**Pitfalls**
+
+- Handlers must be public or internal and have a parameterless constructor for DI to instantiate them.
+- The generic type arguments must exactly match the entity and flow types used by the feed; mismatched types will never be resolved.
+
 ```mermaid
 flowchart BT
   t1672[/"IEntityHandler#lt;T1, T2#gt;"/]

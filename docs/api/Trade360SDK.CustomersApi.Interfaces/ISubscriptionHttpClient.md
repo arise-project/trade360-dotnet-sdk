@@ -7,6 +7,30 @@ Namespace: [`Trade360SDK.CustomersApi.Interfaces`](index.md) · Project: [Trade3
 public interface ISubscriptionHttpClient
 ```
 
+## Overview
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+The [`ISubscriptionHttpClient`](ISubscriptionHttpClient.md) interface defines HTTP operations for managing customer subscriptions, suspensions, and related metadata in the Trade360 SDK.
+
+**Responsibilities**
+
+- Add, remove, and query manual suspensions
+- Retrieve fixture metadata and in‑play schedules
+- Get package quota information
+- Create and delete subscriptions by competition, fixture, or league
+- Fetch current subscription details
+
+**Key members**
+
+- `AddManualSuspension`: Creates a manual suspension for a customer
+- `RemoveManualSuspension`: Deletes an existing manual suspension
+- `GetAllManualSuspensions`: Returns all manual suspensions for the account
+- `SubscribeByCompetition`: Subscribes a customer to a competition
+- `UnSubscribeByLeague`: Removes a league subscription
+
+**Works with:** [`ChangeManualSuspensionRequestDto`](../Trade360SDK.CustomersApi.Entities.SubscriptionApi.Requests/ChangeManualSuspensionRequestDto.md), [`ChangeManualSuspensionResponse`](../Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses/ChangeManualSuspensionResponse.md), [`GetManualSuspensionResponse`](../Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses/GetManualSuspensionResponse.md), [`GetFixtureMetadataRequestDto`](../Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetFixtureMetadataRequestDto.md), [`GetFixtureMetadataCollectionResponse`](../Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/GetFixtureMetadataCollectionResponse.md), [`GetFixtureScheduleRequestDto`](../Trade360SDK.CustomersApi.Entities.SubscriptionApi.Requests/GetFixtureScheduleRequestDto.md), [`FixtureScheduleCollectionResponse`](../Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses/FixtureScheduleCollectionResponse.md), [`PackageQuotaResponse`](../Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses/PackageQuotaResponse.md), [`GetSubscriptionRequestDto`](../Trade360SDK.CustomersApi.Entities.SubscriptionApi.Requests/GetSubscriptionRequestDto.md), [`GetSubscriptionResponse`](../Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses/GetSubscriptionResponse.md), [`CompetitionSubscriptionRequestDto`](../Trade360SDK.CustomersApi.Entities.SubscriptionApi.Requests/CompetitionSubscriptionRequestDto.md), [`CompetitionSubscriptionCollectionResponse`](../Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses/CompetitionSubscriptionCollectionResponse.md), [`FixtureSubscriptionRequestDto`](../Trade360SDK.CustomersApi.Entities.SubscriptionApi.Requests/FixtureSubscriptionRequestDto.md), [`FixtureSubscriptionCollectionResponse`](../Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses/FixtureSubscriptionCollectionResponse.md), [`LeagueSubscriptionRequestDto`](../Trade360SDK.CustomersApi.Entities.SubscriptionApi.Requests/LeagueSubscriptionRequestDto.md), [`LeagueSubscriptionCollectionResponse`](../Trade360SDK.CustomersApi.Entities.SubscriptionApi.Responses/LeagueSubscriptionCollectionResponse.md)
+
 **Derived:** [`SubscriptionHttpClient`](../Trade360SDK.CustomersApi/SubscriptionHttpClient.md)
 
 ## Methods

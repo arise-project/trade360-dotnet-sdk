@@ -7,7 +7,7 @@
 
 | Type | |
 |---|---|
-| [`CustomersApiFactory`](CustomersApiFactory.md) |  |
+| [`CustomersApiFactory`](CustomersApiFactory.md) | *AI:* Provides factory methods to create concrete HTTP client instances for the Customers API, abstracting HttpClient creation and credential handling. |
 | [`MetadataHttpClient`](MetadataHttpClient.md) |  |
 | [`PackageDistributionHttpClient`](PackageDistributionHttpClient.md) |  |
 | [`SubscriptionHttpClient`](SubscriptionHttpClient.md) |  |

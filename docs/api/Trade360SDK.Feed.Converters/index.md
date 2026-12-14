@@ -7,4 +7,4 @@
 
 | Type | |
 |---|---|
-| [`JsonWrappedMessageObjectConverter`](JsonWrappedMessageObjectConverter.md) |  |
+| [`JsonWrappedMessageObjectConverter`](JsonWrappedMessageObjectConverter.md) | *AI:* Converts a raw JSON string into a [`WrappedMessage`](../Trade360SDK.Common.Models/WrappedMessage.md) by extracting the `Header` object and optional `Body` payload. |

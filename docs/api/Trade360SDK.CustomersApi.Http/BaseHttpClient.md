@@ -11,6 +11,8 @@ public abstract class BaseHttpClient : IDisposable
 
 **Component family:** [`BaseHttpClient`](../../families/BaseHttpClient-2.md)
 
+**Family contract** ([BaseHttpClient family](../../families/BaseHttpClient-2.md)): BaseHttpClient supplies a configured HttpClient, package credentials, and a generic `PostEntityAsync` helper so callers can send POST requests and deserialize JSON responses. The family exists to group API clients that share this plumbing while exposing domain‑specific operations.
+
 ## Constructors
 
 ### BaseHttpClient constructor

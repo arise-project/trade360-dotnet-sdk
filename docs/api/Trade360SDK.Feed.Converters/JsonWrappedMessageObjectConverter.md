@@ -7,6 +7,26 @@ Namespace: [`Trade360SDK.Feed.Converters`](index.md) · Project: [Trade360SDK.Fe
 public class JsonWrappedMessageObjectConverter
 ```
 
+## Overview
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+Converts a raw JSON string into a [`WrappedMessage`](../Trade360SDK.Common.Models/WrappedMessage.md) by extracting the `Header` object and optional `Body` payload.
+
+**Responsibilities**
+
+- Parse the input JSON safely using `JsonDocument`
+- Deserialize the `Header` element into a [`MessageHeader`](../Trade360SDK.Common.Models/MessageHeader.md) instance
+- Capture the raw `Body` JSON if present
+- Return a populated [`WrappedMessage`](../Trade360SDK.Common.Models/WrappedMessage.md)
+
+**Key members**
+
+- `ConvertJsonToMessage`: Static method that parses JSON and builds a [`WrappedMessage`](../Trade360SDK.Common.Models/WrappedMessage.md)
+- `JsonWrappedMessageObjectConverter()`: Parameter‑less constructor (no special initialization)
+
+**Works with:** [`WrappedMessage`](../Trade360SDK.Common.Models/WrappedMessage.md), [`MessageHeader`](../Trade360SDK.Common.Models/MessageHeader.md), `JsonDocument`, `JsonSerializer`
+
 ## Constructors
 
 ### JsonWrappedMessageObjectConverter constructor

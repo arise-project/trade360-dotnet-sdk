@@ -7,6 +7,24 @@ Namespace: [`Trade360SDK.Feed.RabbitMQ.Resolvers`](index.md) · Project: [Trade3
 public class MessageProcessorContainer<TFlow> : IMessageProcessorContainer
 ```
 
+## Overview
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+Collects [`IMessageProcessor`](IMessageProcessor.md) implementations for a given flow and provides lookup by the entity key defined in [`Trade360EntityAttribute`](../Trade360SDK.Common.Attributes/Trade360EntityAttribute.md).
+
+**Responsibilities**
+
+- Build a dictionary of processors keyed by entity key during construction
+- Retrieve the appropriate processor for a message type
+
+**Key members**
+
+- `MessageProcessorContainer(IEnumerable<IMessageProcessor>)`: Constructs the container and registers processors that match the generic flow type
+- `GetMessageProcessor`: Returns the registered [`IMessageProcessor`](IMessageProcessor.md) for the supplied message type
+
+**Works with:** [`IMessageProcessor`](IMessageProcessor.md), [`Trade360EntityAttribute`](../Trade360SDK.Common.Attributes/Trade360EntityAttribute.md)
+
 **Inherits / implements:** [`IMessageProcessorContainer`](IMessageProcessorContainer.md)
 
 ## Constructors

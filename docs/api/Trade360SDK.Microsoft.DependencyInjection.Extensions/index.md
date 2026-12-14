@@ -7,4 +7,4 @@
 
 | Type | |
 |---|---|
-| [`ServiceCollectionExtensions`](ServiceCollectionExtensions.md) |  |
+| [`ServiceCollectionExtensions`](ServiceCollectionExtensions.md) | *AI:* Provides extension methods to register Trade360 API clients and related services into an IServiceCollection, applying retry and circuit‑breaker policies for resilience. |

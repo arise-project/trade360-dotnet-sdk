@@ -7,6 +7,25 @@
 | Kind | Library |
 | Target frameworks | netstandard2.1 |
 
+## Overview
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+Provides extension methods that register Trade360 SDK services into an `IServiceCollection`. Use it when configuring dependency injection in .NET applications that need the Customers API or Snapshot API clients.
+
+**Responsibilities**
+
+- Add HTTP clients for Customers API and Snapshot API
+- Configure Polly policies for resilience
+- Expose typed client factories
+- Integrate with Microsoft.Extensions.DependencyInjection
+
+**Key types**
+
+- `ServiceCollectionExtensions`: Static class containing `IServiceCollection` extension methods to register SDK services
+
+Depends on `Trade360SDK.CustomersApi` and `Trade360SDK.SnapshotApi` to expose their clients, and on `Microsoft.Extensions.Http.Polly` to apply retry and circuit‑breaker policies.
+
 ## Depends on
 
 - [Trade360SDK.CustomersApi](Trade360SDK.CustomersApi.md)

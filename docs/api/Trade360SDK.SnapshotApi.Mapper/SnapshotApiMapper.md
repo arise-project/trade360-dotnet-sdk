@@ -7,6 +7,31 @@ Namespace: [`Trade360SDK.SnapshotApi.Mapper`](index.md) · Project: [Trade360SDK
 public static class SnapshotApiMapper
 ```
 
+## Overview
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+Provides static mapping functions that translate incoming request DTOs into the internal request models used by the Snapshot API, ensuring a single place for property copying logic.
+
+**Responsibilities**
+
+- Convert each supported DTO to the appropriate request type
+- Copy all relevant properties from source to target
+- Expose overloads for different DTO categories
+- Maintain consistent mapping behavior across the SDK
+- Keep mapping code isolated from business logic
+
+**Key members**
+
+- `Map(GetFixturesRequestDto source)`: Creates a [`BaseStandardRequest`](../Trade360SDK.SnapshotApi.Entities.Requests/BaseStandardRequest.md) from a [`GetFixturesRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetFixturesRequestDto.md)
+- `Map(GetLivescoreRequestDto source)`: Creates a [`BaseStandardRequest`](../Trade360SDK.SnapshotApi.Entities.Requests/BaseStandardRequest.md) from a [`GetLivescoreRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetLivescoreRequestDto.md)
+- `Map(GetMarketRequestDto source)`: Creates a [`BaseStandardRequest`](../Trade360SDK.SnapshotApi.Entities.Requests/BaseStandardRequest.md) from a [`GetMarketRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetMarketRequestDto.md)
+- `Map(GetOutrightFixturesRequestDto source)`: Creates a [`BaseOutrightRequest`](../Trade360SDK.SnapshotApi.Entities.Requests/BaseOutrightRequest.md) from a [`GetOutrightFixturesRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetOutrightFixturesRequestDto.md)
+- `Map(GetOutrightLivescoreRequestDto source)`: Creates a [`BaseOutrightRequest`](../Trade360SDK.SnapshotApi.Entities.Requests/BaseOutrightRequest.md) from a [`GetOutrightLivescoreRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetOutrightLivescoreRequestDto.md)
+- `Map(GetOutrightMarketsRequestDto source)`: Creates a [`BaseOutrightRequest`](../Trade360SDK.SnapshotApi.Entities.Requests/BaseOutrightRequest.md) from a [`GetOutrightMarketsRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetOutrightMarketsRequestDto.md)
+
+**Works with:** [`GetFixturesRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetFixturesRequestDto.md), [`GetLivescoreRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetLivescoreRequestDto.md), [`GetMarketRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetMarketRequestDto.md), [`GetOutrightFixturesRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetOutrightFixturesRequestDto.md), [`GetOutrightLivescoreRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetOutrightLivescoreRequestDto.md), [`GetOutrightMarketsRequestDto`](../Trade360SDK.SnapshotApi.Entities.Requests/GetOutrightMarketsRequestDto.md), [`BaseStandardRequest`](../Trade360SDK.SnapshotApi.Entities.Requests/BaseStandardRequest.md), [`BaseOutrightRequest`](../Trade360SDK.SnapshotApi.Entities.Requests/BaseOutrightRequest.md)
+
 ## Methods
 
 ### Map

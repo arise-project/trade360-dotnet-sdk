@@ -7,4 +7,4 @@
 
 | Type | |
 |---|---|
-| [`ServiceCollectionExtensions`](ServiceCollectionExtensions.md) |  |
+| [`ServiceCollectionExtensions`](ServiceCollectionExtensions.md) | *AI:* Provides extension methods that register Trade360 snapshot API clients with the .NET dependency injection container, so applications can obtain configured in‑play and prematch snapshot clients via IServiceCollection. |

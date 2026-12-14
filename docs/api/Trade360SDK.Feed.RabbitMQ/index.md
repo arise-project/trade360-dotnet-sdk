@@ -7,5 +7,5 @@
 
 | Type | |
 |---|---|
-| [`RabbitMqFeed`](RabbitMqFeed.md) |  |
-| [`RabbitMqFeedFactory`](RabbitMqFeedFactory.md) |  |
+| [`RabbitMqFeed`](RabbitMqFeed.md) | *AI:* Provides a RabbitMQ implementation of [`IFeed`](../Trade360SDK.Feed/IFeed.md) that connects to a broker, consumes messages from a resolved queue, and forwards them to the configured message processors. |
+| [`RabbitMqFeedFactory`](RabbitMqFeedFactory.md) | *AI:* Concrete [`IFeedFactory`](../Trade360SDK.Feed/IFeedFactory.md) that builds a [`RabbitMqFeed`](RabbitMqFeed.md) by resolving required services from an `IServiceProvider`. |

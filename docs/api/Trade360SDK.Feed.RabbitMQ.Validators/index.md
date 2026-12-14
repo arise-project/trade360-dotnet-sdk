@@ -7,4 +7,4 @@
 
 | Type | |
 |---|---|
-| [`RmqConnectionSettingsValidator`](RmqConnectionSettingsValidator.md) |  |
+| [`RmqConnectionSettingsValidator`](RmqConnectionSettingsValidator.md) | *AI:* Validates a [`RmqConnectionSettings`](../Trade360SDK.Feed.Configuration/RmqConnectionSettings.md) instance to ensure all required RabbitMQ connection parameters are present and within allowed ranges, preventing runtime configuration errors. |

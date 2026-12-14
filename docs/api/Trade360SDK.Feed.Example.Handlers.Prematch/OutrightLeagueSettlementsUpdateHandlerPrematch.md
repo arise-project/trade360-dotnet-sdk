@@ -11,6 +11,8 @@ public class OutrightLeagueSettlementsUpdateHandlerPrematch : IEntityHandler<Out
 
 **Component family:** [`IEntityHandler<T1, T2>`](../../families/IEntityHandler-2.md)
 
+**In the [IEntityHandler&lt;T1, T2&gt; family](../../families/IEntityHandler-2.md):** handles [`OutrightLeagueSettlementUpdate`](../Trade360SDK.Common.Entities.MessageTypes/OutrightLeagueSettlementUpdate.md) for `Prematch` Use it when processing league settlement information before play
+
 ## Constructors
 
 ### OutrightLeagueSettlementsUpdateHandlerPrematch constructor
