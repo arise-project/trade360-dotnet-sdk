@@ -8,17 +8,27 @@ How far this documentation of `lsportsltd/trade360-dotnet-sdk` at `6bb23bf94f9a`
 | | |
 |---|---:|
 | Pages | 345 |
-| … from the code only | 345 |
-| … with AI drafts | 0 |
-| … refined by AI | 0 |
-
-Not written yet: features.
+| … from the code only | 240 |
+| … with AI drafts | 97 |
+| … refined by AI | 8 |
+| AI explanations written | 48 of 48 (100 %) |
+| … reused from earlier runs | 45 |
 
 ## Grounding
 
-No AI text in this run: every page is generated from the code itself.
+Every name the AI wrote as code (in backticks, or as a key type or member) was checked against the index of this commit. An unknown name got one repair turn that offered the closest real symbols; what was still unknown after it was cut out with its sentence.
+
+| | |
+|---|---:|
+| Names checked | 52 |
+| Unknown names found | 1 (1.9 %) |
+| … fixed by the repair | 0 |
+| … cut out (none of them is in the docs) | 1 |
+| Sentences removed / list items removed | 2 / 1 |
 
 ## Checks
 
 - Links between pages: all resolve.
 - Diagrams: all pass the Mermaid check.
+
+*Model `gpt-oss`, 9,679 tokens, AI time 58 s; run time 0.1 min.*

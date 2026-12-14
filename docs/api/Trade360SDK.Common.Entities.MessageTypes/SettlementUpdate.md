@@ -11,6 +11,8 @@ public class SettlementUpdate : MessageUpdate
 
 **Component family:** [`MessageUpdate`](../../families/MessageUpdate.md)
 
+**In the [MessageUpdate family](../../families/MessageUpdate.md):** provides settlement details for standard (non‑outright) bets Use it when you need to apply the final result of a regular market bet
+
 ## Constructors
 
 ### SettlementUpdate constructor

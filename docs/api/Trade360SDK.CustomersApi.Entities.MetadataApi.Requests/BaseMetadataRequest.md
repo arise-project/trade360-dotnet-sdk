@@ -13,6 +13,8 @@ public class BaseMetadataRequest : BaseRequest
 
 **Component family:** [`BaseRequest`](../../families/BaseRequest.md), [`BaseMetadataRequest`](../../families/BaseMetadataRequest.md)
 
+**Family contract** ([BaseMetadataRequest family](../../families/BaseMetadataRequest.md)): The [`BaseMetadataRequest`](BaseMetadataRequest.md) class inherits from `BaseRequest` and adds a nullable `LanguageId` property, serving as the common base for all metadata‑related request objects that may need a language context.
+
 ## Constructors
 
 ### BaseMetadataRequest constructor

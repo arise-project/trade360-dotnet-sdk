@@ -7,6 +7,32 @@ Namespace: [`Trade360SDK.Common.Models`](index.md) · Project: [Trade360SDK.Comm
 public class TransportMessageHeaders
 ```
 
+## Overview
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+Represents the set of header fields for a transport message, providing a strongly‑typed view of values extracted from a property dictionary.
+
+**Responsibilities**
+
+- Validate and extract required header values from a dictionary
+- Expose each header as a read‑only property for consumers
+- Encapsulate the mapping between dictionary keys and header fields
+- Throw clear errors when mandatory headers are missing
+
+**Key members**
+
+- `CreateFromProperties`: Creates a new instance by reading required and optional header values from an `IDictionary<string, object>`
+- `FixtureId`: Holds the identifier of the fixture (optional header)
+- `MarketId`: Holds the identifier of the market (optional header)
+- `MessageGuid`: Stores the unique identifier of the message (required header)
+- `MessageSequence`: Stores the sequence number of the message (optional header)
+- `MessageType`: Indicates the type of the message (required header)
+- `SportId`: Holds the identifier of the sport (optional header)
+- `TimestampInMs`: Stores the message timestamp in milliseconds (required header)
+
+**Works with:** `IDictionary<string, object>`
+
 ## Properties
 
 ### FixtureId

@@ -11,6 +11,8 @@ public class MarketUpdate : MessageUpdate
 
 **Component family:** [`MessageUpdate`](../../families/MessageUpdate.md)
 
+**In the [MessageUpdate family](../../families/MessageUpdate.md):** holds market‑specific data such as odds, selections, and market status (details not shown) Use it when you need to react to changes in betting markets for a fixture
+
 ## Constructors
 
 ### MarketUpdate constructor

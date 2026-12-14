@@ -7,6 +7,24 @@ Namespace: [`Trade360SDK.Common.Attributes`](index.md) · Project: [Trade360SDK.
 public class Trade360EntityAttribute : Attribute
 ```
 
+## Overview
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+Annotates a processor class with an integer entity key used for registration in [`MessageProcessorContainer<TFlow>`](../Trade360SDK.Feed.RabbitMQ.Resolvers/MessageProcessorContainer-1.md).
+
+**Responsibilities**
+
+- Store the entity key supplied at construction
+- Expose the entity key through a read‑only property
+
+**Key members**
+
+- `Trade360EntityAttribute(int)`: Initializes the attribute with the entity key
+- `EntityKey`: Gets the entity key associated with the attribute
+
+**Works with:** [`MessageProcessorContainer<TFlow>`](../Trade360SDK.Feed.RabbitMQ.Resolvers/MessageProcessorContainer-1.md)
+
 ## Constructors
 
 ### Trade360EntityAttribute constructor

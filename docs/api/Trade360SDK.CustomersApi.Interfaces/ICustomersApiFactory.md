@@ -7,6 +7,26 @@ Namespace: [`Trade360SDK.CustomersApi.Interfaces`](index.md) · Project: [Trade3
 public interface ICustomersApiFactory
 ```
 
+## Overview
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+Factory for creating HTTP client instances used by the Customers API.
+
+**Responsibilities**
+
+- Create a metadata client
+- Create a package distribution client
+- Create a subscription client
+
+**Key members**
+
+- `CreateMetadataHttpClient`: Creates an [`IMetadataHttpClient`](IMetadataHttpClient.md) instance
+- `CreatePackageDistributionHttpClient`: Creates an [`IPackageDistributionHttpClient`](IPackageDistributionHttpClient.md) instance
+- `CreateSubscriptionHttpClient`: Creates an [`ISubscriptionHttpClient`](ISubscriptionHttpClient.md) instance
+
+**Works with:** [`IPackageDistributionHttpClient`](IPackageDistributionHttpClient.md)
+
 **Derived:** [`CustomersApiFactory`](../Trade360SDK.CustomersApi/CustomersApiFactory.md)
 
 ## Methods

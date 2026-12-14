@@ -7,6 +7,25 @@ Namespace: [`Trade360SDK.Feed.RabbitMQ.Extensions`](index.md) · Project: [Trade
 public static class FeedServiceCollectionExtensions
 ```
 
+## Overview
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+Provides extension method to register all RabbitMQ feed components into the DI container, enabling the Trade360 feed SDK to be used via dependency injection.
+
+**Responsibilities**
+
+- Registers [`IFeedFactory`](../Trade360SDK.Feed/IFeedFactory.md) implementation
+- Adds [`MessageProcessorContainer`](../Trade360SDK.Feed.RabbitMQ.Resolvers/MessageProcessorContainer-1.md) instances for different feed contexts
+- Registers [`IMessageProcessor`](../Trade360SDK.Feed.RabbitMQ.Resolvers/IMessageProcessor.md) implementations for each supported update type
+- Ensures all required services are available as singletons
+
+**Key members**
+
+- `AddT360RmqFeedSdk`: Extension method that wires RabbitMQ feed services into an `IServiceCollection` using configuration
+
+**Works with:** `IServiceCollection`, `IConfiguration`, [`IFeedFactory`](../Trade360SDK.Feed/IFeedFactory.md), [`RabbitMqFeedFactory`](../Trade360SDK.Feed.RabbitMQ/RabbitMqFeedFactory.md), [`MessageProcessorContainer<InPlay>`](../Trade360SDK.Feed.RabbitMQ.Resolvers/MessageProcessorContainer-1.md), [`MessageProcessorContainer<PreMatch>`](../Trade360SDK.Feed.RabbitMQ.Resolvers/MessageProcessorContainer-1.md), [`IMessageProcessor`](../Trade360SDK.Feed.RabbitMQ.Resolvers/IMessageProcessor.md), [`MessageProcessor<FixtureMetadataUpdate, InPlay>`](../Trade360SDK.Feed.RabbitMQ.Resolvers/MessageProcessor-2.md), [`MessageProcessor<HeartbeatUpdate, InPlay>`](../Trade360SDK.Feed.RabbitMQ.Resolvers/MessageProcessor-2.md), [`MessageProcessor<LivescoreUpdate, InPlay>`](../Trade360SDK.Feed.RabbitMQ.Resolvers/MessageProcessor-2.md), [`MessageProcessor<KeepAliveUpdate, InPlay>`](../Trade360SDK.Feed.RabbitMQ.Resolvers/MessageProcessor-2.md), [`MessageProcessor<SettlementUpdate, InPlay>`](../Trade360SDK.Feed.RabbitMQ.Resolvers/MessageProcessor-2.md), [`MessageProcessor<MarketUpdate, InPlay>`](../Trade360SDK.Feed.RabbitMQ.Resolvers/MessageProcessor-2.md), [`MessageProcessor<OutrightLeagueUpdate, InPlay>`](../Trade360SDK.Feed.RabbitMQ.Resolvers/MessageProcessor-2.md)
+
 ## Methods
 
 ### AddT360RmqFeedSdk

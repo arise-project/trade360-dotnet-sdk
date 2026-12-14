@@ -7,7 +7,7 @@
 
 | Type | |
 |---|---|
-| [`ICustomersApiFactory`](ICustomersApiFactory.md) |  |
-| [`IMetadataHttpClient`](IMetadataHttpClient.md) |  |
-| [`IPackageDistributionHttpClient`](IPackageDistributionHttpClient.md) |  |
-| [`ISubscriptionHttpClient`](ISubscriptionHttpClient.md) |  |
+| [`ICustomersApiFactory`](ICustomersApiFactory.md) | *AI:* Factory for creating HTTP client instances used by the Customers API. |
+| [`IMetadataHttpClient`](IMetadataHttpClient.md) | *AI:* Provides a strongly‑typed HTTP client for retrieving reference metadata from the Trade360 Customers API. Centralises all metadata calls so callers can request cities, leagues, venues, etc., without handling raw HTTP details. |
+| [`IPackageDistributionHttpClient`](IPackageDistributionHttpClient.md) | *AI:* Defines HTTP operations for managing package distribution lifecycle. |
+| [`ISubscriptionHttpClient`](ISubscriptionHttpClient.md) | *AI:* The [`ISubscriptionHttpClient`](ISubscriptionHttpClient.md) interface defines HTTP operations for managing customer subscriptions, suspensions, and related metadata in the Trade360 SDK. |

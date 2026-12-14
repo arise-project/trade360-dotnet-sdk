@@ -11,6 +11,8 @@ public class MetadataHttpClient : BaseHttpClient, IMetadataHttpClient
 
 **Component family:** [`BaseHttpClient`](../../families/BaseHttpClient-2.md)
 
+**In the [BaseHttpClient family](../../families/BaseHttpClient-2.md):** exposes metadata endpoints (sports, locations, leagues, markets, translations) and implements [`IMetadataHttpClient`](../Trade360SDK.CustomersApi.Interfaces/IMetadataHttpClient.md) Use it when you need to read static reference data from the Customers API
+
 ## Constructors
 
 ### MetadataHttpClient constructor

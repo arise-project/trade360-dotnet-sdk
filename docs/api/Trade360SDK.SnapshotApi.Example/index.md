@@ -7,4 +7,4 @@
 
 | Type | |
 |---|---|
-| [`SampleService`](SampleService.md) |  |
+| [`SampleService`](SampleService.md) | *AI:* Provides a hosted background service that runs an interactive console menu to fetch snapshot data using the in‑play and prematch APIs. |

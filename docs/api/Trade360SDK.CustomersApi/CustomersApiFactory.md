@@ -7,6 +7,29 @@ Namespace: [`Trade360SDK.CustomersApi`](index.md) · Project: [Trade360SDK.Custo
 public class CustomersApiFactory : ICustomersApiFactory
 ```
 
+## Overview
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+Provides factory methods to create concrete HTTP client instances for the Customers API, abstracting HttpClient creation and credential handling.
+
+**Responsibilities**
+
+- Resolve `IHttpClientFactory` from the injected `IServiceProvider`
+- Instantiate [`MetadataHttpClient`](MetadataHttpClient.md) with optional base URL and credentials
+- Instantiate [`PackageDistributionHttpClient`](PackageDistributionHttpClient.md) with optional base URL and credentials
+- Instantiate [`SubscriptionHttpClient`](SubscriptionHttpClient.md) with optional base URL and credentials
+- Expose creation methods through the [`ICustomersApiFactory`](../Trade360SDK.CustomersApi.Interfaces/ICustomersApiFactory.md) interface
+
+**Key members**
+
+- `CreateMetadataHttpClient`: Creates an [`IMetadataHttpClient`](../Trade360SDK.CustomersApi.Interfaces/IMetadataHttpClient.md) using the resolved `IHttpClientFactory`
+- `CreatePackageDistributionHttpClient`: Creates an [`IPackageDistributionHttpClient`](../Trade360SDK.CustomersApi.Interfaces/IPackageDistributionHttpClient.md) using the resolved `IHttpClientFactory`
+- `CreateSubscriptionHttpClient`: Creates an [`ISubscriptionHttpClient`](../Trade360SDK.CustomersApi.Interfaces/ISubscriptionHttpClient.md) using the resolved `IHttpClientFactory`
+- `CustomersApiFactory(IServiceProvider)`: Constructor that receives the DI `IServiceProvider`
+
+**Works with:** `IServiceProvider`, `IHttpClientFactory`, [`IMetadataHttpClient`](../Trade360SDK.CustomersApi.Interfaces/IMetadataHttpClient.md), [`IPackageDistributionHttpClient`](../Trade360SDK.CustomersApi.Interfaces/IPackageDistributionHttpClient.md), [`ISubscriptionHttpClient`](../Trade360SDK.CustomersApi.Interfaces/ISubscriptionHttpClient.md), [`MetadataHttpClient`](MetadataHttpClient.md), [`PackageDistributionHttpClient`](PackageDistributionHttpClient.md), [`SubscriptionHttpClient`](SubscriptionHttpClient.md), [`PackageCredentials`](../Trade360SDK.Common.Configuration/PackageCredentials.md)
+
 **Inherits / implements:** [`ICustomersApiFactory`](../Trade360SDK.CustomersApi.Interfaces/ICustomersApiFactory.md)
 
 ## Constructors

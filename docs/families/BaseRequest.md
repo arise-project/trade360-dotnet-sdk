@@ -3,6 +3,50 @@
 
 Class [`BaseRequest`](../api/Trade360SDK.CustomersApi.Entities.Base/BaseRequest.md) in [Trade360SDK.CustomersApi](../projects/Trade360SDK.CustomersApi.md), with 19 types that implement or derive from it.
 
+## How this family works
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+`BaseRequest` supplies the authentication (UserName, Password) and package context (PackageId) required for every Customers API call. All request objects inherit it so the client can consistently attach these credentials.
+
+### Variants
+
+| Type | Differs by | Use when |
+|---|---|---|
+| `` `BaseMetadataRequest` `` | adds optional `LanguageId` for language‑specific metadata | requesting any metadata where language selection matters |
+| `` `GetFixtureMetadataRequest` `` | adds date range (`FromDate`, `ToDate`) and filter collections (`SportIds`, `LocationIds`, `LeagueIds`) | retrieving fixture metadata within a period or limited to specific sports, locations or leagues |
+| `` `GetIncidentsRequest` `` | adds `SportIds`, `LocationIds`, `LeagueIds` filters (no dates) | fetching incident data for selected sports, locations or leagues |
+| `` `GetSeasonsRequest` `` | adds `SportIds`, `LocationIds`, `LeagueIds` filters | listing seasons for particular sports, locations or leagues |
+| `` `GetToursRequest` `` | adds `SportIds`, `LocationIds`, `LeagueIds` filters | retrieving tour information for chosen sports, locations or leagues |
+| `` `ChangeManualSuspensionRequest` `` | adds properties specific to manual suspension (see source) | manually toggling suspension state of a subscription |
+| `` `CompetitionSubscriptionRequest` `` | adds properties specific to competition subscription (see source) | subscribing or updating a competition subscription |
+| `` `FixtureSubscriptionRequest` `` | adds properties specific to fixture subscription (see source) | subscribing or updating a fixture subscription |
+| `` `GetFixtureScheduleRequest` `` | adds `SportIds`, `LocationIds`, `LeagueIds` filters (no dates) | requesting the schedule of fixtures for selected criteria |
+| `` `GetSubscriptionRequest` `` | adds `SportIds`, `LocationIds`, `LeagueIds` filters | retrieving subscription information filtered by sport, location or league |
+| `` `LeagueSubscriptionRequest` `` | adds properties specific to league subscription (see source) | subscribing or updating a league subscription |
+| `` `GetCitiesRequest` `` | no extra members (inherits only `LanguageId` from [`BaseMetadataRequest`](../api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/BaseMetadataRequest.md)) | listing city metadata |
+| `` `GetCompetitionsRequest` `` | no extra members (inherits only `LanguageId`) | listing competition metadata |
+| `` `GetLeaguesRequest` `` | no extra members (inherits only `LanguageId`) | listing league metadata |
+| `` `GetMarketsRequest` `` | no extra members (inherits only `LanguageId`) | listing market metadata |
+| `` `GetParticipantsRequest` `` | no extra members (inherits only `LanguageId`) | listing participant metadata |
+| `` `GetStatesRequest` `` | no extra members (inherits only `LanguageId`) | listing state metadata |
+| `` `GetTranslationsRequest` `` | no extra members (inherits only `LanguageId`) | listing translation metadata |
+| `` `GetVenuesRequest` `` | no extra members (inherits only `LanguageId`) | listing venue metadata |
+
+### Adding a variant
+
+Create a new request by inheriting from `BaseRequest` (or from an existing intermediate type like [`BaseMetadataRequest`](../api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/BaseMetadataRequest.md)) and adding public properties that represent the API’s query parameters. No methods need overriding; the SDK reads the properties via reflection.
+
+### Creating and registering
+
+No DI registration exists for request types; they are instantiated directly by the consumer and passed to the SDK’s client methods.
+
+**Pitfalls**
+
+- `UserName`, `Password` and `PackageId` must be set for every request or the call will be rejected
+- Optional filter collections that are null are ignored – populate only needed filters
+- `LanguageId` is only respected on metadata requests that inherit [`BaseMetadataRequest`](../api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/BaseMetadataRequest.md)
+
 ```mermaid
 flowchart BT
   t972["BaseRequest"]

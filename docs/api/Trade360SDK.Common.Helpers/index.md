@@ -7,4 +7,4 @@
 
 | Type | |
 |---|---|
-| [`Trade360AttributeHelper`](Trade360AttributeHelper.md) |  |
+| [`Trade360AttributeHelper`](Trade360AttributeHelper.md) | *AI:* Provides a helper to discover entity types that are marked with the [`Trade360EntityAttribute`](../Trade360SDK.Common.Attributes/Trade360EntityAttribute.md) in the current assembly. |

@@ -11,6 +11,8 @@ public class OutrightSettlementsUpdate : MessageUpdate
 
 **Component family:** [`MessageUpdate`](../../families/MessageUpdate.md)
 
+**In the [MessageUpdate family](../../families/MessageUpdate.md):** aggregates multiple outright settlement records in one message Use it when you receive batch settlement information for several outright bets
+
 ## Constructors
 
 ### OutrightSettlementsUpdate constructor

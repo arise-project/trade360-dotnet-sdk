@@ -7,6 +7,42 @@
 | Kind | Library |
 | Target frameworks | netstandard2.1 |
 
+## Overview
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+Trade360SDK.CustomersApi supplies the data contracts, validators, mappers, and strongly‑typed HTTP clients needed to call Trade360’s customer‑related metadata and subscription services. Use it when your application must retrieve translations, locations, competitions, leagues, markets, venues, or manage fixture subscriptions through the Trade360 API.
+
+**Responsibilities**
+
+- Define request DTOs such as [`GetTranslationsRequest`](../api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetTranslationsRequest.md) that inherit from `BaseRequest`
+- Validate request objects with validators like [`GetTranslationsRequestValidator`](../api/Trade360SDK.CustomersApi.Validators/GetTranslationsRequestValidator.md)
+- Expose [`IMetadataHttpClient`](../api/Trade360SDK.CustomersApi.Interfaces/IMetadataHttpClient.md) and [`ISubscriptionHttpClient`](../api/Trade360SDK.CustomersApi.Interfaces/ISubscriptionHttpClient.md) implementations ([`MetadataHttpClient`](../api/Trade360SDK.CustomersApi/MetadataHttpClient.md)) for metadata and subscription calls
+- Map between API DTOs and domain models via [`CustomersApiMapper`](../api/Trade360SDK.CustomersApi.Mapper/CustomersApiMapper.md)
+- Create concrete HTTP client instances through [`CustomersApiFactory`](../api/Trade360SDK.CustomersApi/CustomersApiFactory.md) and [`ICustomersApiFactory`](../api/Trade360SDK.CustomersApi.Interfaces/ICustomersApiFactory.md)
+
+**Key types**
+
+- [`HeaderResponse`](../api/Trade360SDK.CustomersApi.Entities.Base/HeaderResponse.md): Encapsulates HTTP response headers returned by the API
+- `BaseRequest`: Base class for all request DTOs, providing common properties
+- [`GetTranslationsRequest`](../api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetTranslationsRequest.md): DTO for requesting translation data
+- [`MetadataHttpClient`](../api/Trade360SDK.CustomersApi/MetadataHttpClient.md): Concrete implementation of [`IMetadataHttpClient`](../api/Trade360SDK.CustomersApi.Interfaces/IMetadataHttpClient.md) that performs metadata HTTP calls
+- `BaseResponse`: Generic wrapper for API responses, containing status information and a typed body
+- `Sport`: Domain entity representing a sport
+- `League`: Domain entity representing a league within a sport
+- `Market`: Domain entity representing a betting market
+- [`CompetitionCollectionResponse`](../api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/CompetitionCollectionResponse.md): Response type containing a collection of competitions
+- [`TranslationResponse`](../api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/TranslationResponse.md): Response type containing translation data
+- [`IPackageDistributionHttpClient`](../api/Trade360SDK.CustomersApi.Interfaces/IPackageDistributionHttpClient.md): Interface defining HTTP operations for package distribution lifecycle
+- [`ICustomersApiFactory`](../api/Trade360SDK.CustomersApi.Interfaces/ICustomersApiFactory.md): Interface for factories that create Customers API HTTP client instances
+- [`IMetadataHttpClient`](../api/Trade360SDK.CustomersApi.Interfaces/IMetadataHttpClient.md): Interface exposing strongly‑typed metadata retrieval methods
+- [`ISubscriptionHttpClient`](../api/Trade360SDK.CustomersApi.Interfaces/ISubscriptionHttpClient.md): Interface exposing HTTP methods for managing customer subscriptions and related metadata
+- [`CustomersApiFactory`](../api/Trade360SDK.CustomersApi/CustomersApiFactory.md): Factory class that creates concrete HTTP client instances and handles credential setup
+- [`CustomersApiMapper`](../api/Trade360SDK.CustomersApi.Mapper/CustomersApiMapper.md): Central mapper that converts API DTOs to SDK request models
+- [`GetTranslationsRequestValidator`](../api/Trade360SDK.CustomersApi.Validators/GetTranslationsRequestValidator.md): Validator that checks [`GetTranslationsRequest`](../api/Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetTranslationsRequest.md) instances before they are sent
+
+Depends on `Trade360SDK.Common` for shared utilities and base types, and on Microsoft.Extensions packages for configuration, dependency injection, HTTP handling, and logging.
+
 ## Depends on
 
 - [Trade360SDK.Common](Trade360SDK.Common.md)

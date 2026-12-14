@@ -7,6 +7,25 @@ Namespace: [`Trade360SDK.CustomersApi.Validators`](index.md) · Project: [Trade3
 public static class GetTranslationsRequestValidator
 ```
 
+## Overview
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+Validates a [`GetTranslationsRequest`](../Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetTranslationsRequest.md) instance before it is processed by the Customers API.
+
+**Responsibilities**
+
+- Ensures the Languages collection is present and non‑empty
+- Rejects language values that are zero
+- Requires at least one identifier collection (SportIds, LocationIds, LeagueIds, MarketIds, ParticipantIds) to be populated
+- Throws ArgumentException with a clear message when validation fails
+
+**Key members**
+
+- `Validate`: Checks the request fields and throws if any rule is violated
+
+**Works with:** [`GetTranslationsRequest`](../Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetTranslationsRequest.md)
+
 ## Methods
 
 ### Validate

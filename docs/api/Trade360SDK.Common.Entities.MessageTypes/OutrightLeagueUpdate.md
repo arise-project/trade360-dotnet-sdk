@@ -11,6 +11,8 @@ public class OutrightLeagueUpdate : MessageUpdate
 
 **Component family:** [`MessageUpdate`](../../families/MessageUpdate.md)
 
+**In the [MessageUpdate family](../../families/MessageUpdate.md):** provides league‑level outright data (e.g., standings, points) without market details Use it when you need overall league outright information rather than market‑specific events
+
 ## Constructors
 
 ### OutrightLeagueUpdate constructor

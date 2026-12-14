@@ -1,0 +1,33 @@
+[
+  {
+    "Job": "family:T:Trade360SDK.Common.Entities.MessageTypes.MessageUpdate",
+    "Kind": "family",
+    "NamesChecked": 8,
+    "UnknownBeforeRepair": [
+      "Trade360Entity"
+    ],
+    "UnknownAfterRepair": [
+      "Trade360Entity"
+    ],
+    "SentencesRemoved": 2,
+    "ItemsRemoved": 1
+  },
+  {
+    "Job": "architecture",
+    "Kind": "architecture",
+    "NamesChecked": 15,
+    "UnknownBeforeRepair": [],
+    "UnknownAfterRepair": [],
+    "SentencesRemoved": 0,
+    "ItemsRemoved": 0
+  },
+  {
+    "Job": "features",
+    "Kind": "features",
+    "NamesChecked": 29,
+    "UnknownBeforeRepair": [],
+    "UnknownAfterRepair": [],
+    "SentencesRemoved": 0,
+    "ItemsRemoved": 0
+  }
+]

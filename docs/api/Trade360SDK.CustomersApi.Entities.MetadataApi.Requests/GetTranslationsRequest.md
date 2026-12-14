@@ -11,6 +11,8 @@ public class GetTranslationsRequest : BaseMetadataRequest
 
 **Component family:** [`BaseRequest`](../../families/BaseRequest.md), [`BaseMetadataRequest`](../../families/BaseMetadataRequest.md)
 
+**In the [BaseMetadataRequest family](../../families/BaseMetadataRequest.md):** adds filter collections for `SportIds`, `LocationIds`, `LeagueIds`, `MarketIds`, `ParticipantIds`, and `Languages` to select which translations to return. Use it when fetch translation strings for selected entities and languages.
+
 ## Constructors
 
 ### GetTranslationsRequest constructor

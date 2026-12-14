@@ -7,6 +7,28 @@ Namespace: [`Trade360SDK.CustomersApi.Interfaces`](index.md) · Project: [Trade3
 public interface IMetadataHttpClient
 ```
 
+## Overview
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+Provides a strongly‑typed HTTP client for retrieving reference metadata from the Trade360 Customers API. Centralises all metadata calls so callers can request cities, leagues, venues, etc., without handling raw HTTP details.
+
+**Responsibilities**
+
+- Expose async methods for each metadata endpoint.
+- Accept request DTOs and cancellation tokens.
+- Return domain models or response wrappers.
+- Hide HTTP request construction and deserialization.
+
+**Key members**
+
+- `GetCitiesAsync`: Fetches a collection of [`City`](../Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/City.md) objects based on [`GetCitiesRequestDto`](../Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetCitiesRequestDto.md).
+- `GetCompetitionsAsync`: Retrieves competition data wrapped in [`CompetitionCollectionResponse`](../Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/CompetitionCollectionResponse.md).
+- `GetLocationsAsync`: Returns all available `Location` entries.
+- `GetTranslationsAsync`: Obtains localized strings via [`TranslationResponse`](../Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/TranslationResponse.md).
+
+**Works with:** [`City`](../Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/City.md), [`GetCitiesRequestDto`](../Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetCitiesRequestDto.md), [`CompetitionCollectionResponse`](../Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/CompetitionCollectionResponse.md), [`GetCompetitionsRequestDto`](../Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetCompetitionsRequestDto.md), `Location`, `Market`, [`GetMarketsRequestDto`](../Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetMarketsRequestDto.md), [`TranslationResponse`](../Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/TranslationResponse.md), [`GetTranslationsRequestDto`](../Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetTranslationsRequestDto.md), [`Venue`](../Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/Venue.md), [`GetVenuesRequestDto`](../Trade360SDK.CustomersApi.Entities.MetadataApi.Requests/GetVenuesRequestDto.md)
+
 **Derived:** [`MetadataHttpClient`](../Trade360SDK.CustomersApi/MetadataHttpClient.md)
 
 ## Methods

@@ -11,6 +11,8 @@ public class LivescoreUpdate : MessageUpdate
 
 **Component family:** [`MessageUpdate`](../../families/MessageUpdate.md)
 
+**In the [MessageUpdate family](../../families/MessageUpdate.md):** carries live scoring data (source not shown but typically includes scores, periods, timestamps) Use it when you need the most recent score information for an ongoing match
+
 ## Constructors
 
 ### LivescoreUpdate constructor

@@ -11,6 +11,8 @@ public class BaseOutrightRequest : BaseRequest
 
 **Component family:** [`BaseRequest`](../../families/BaseRequest-2.md)
 
+**In the [BaseRequest family](../../families/BaseRequest-2.md):** adds `Tournaments` collection and omits `Leagues`; otherwise shares the same temporal and sport filters as the standard variant. Use it when requesting outright‑type data where tournament identifiers are required instead of league identifiers.
+
 ## Constructors
 
 ### BaseOutrightRequest constructor

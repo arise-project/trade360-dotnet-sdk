@@ -11,6 +11,8 @@ public class OutrightScoreUpdate : MessageUpdate
 
 **Component family:** [`MessageUpdate`](../../families/MessageUpdate.md)
 
+**In the [MessageUpdate family](../../families/MessageUpdate.md):** delivers score updates that affect outright calculations (e.g., final scores for settlement) Use it when you need score changes that impact outright bet outcomes
+
 ## Constructors
 
 ### OutrightScoreUpdate constructor

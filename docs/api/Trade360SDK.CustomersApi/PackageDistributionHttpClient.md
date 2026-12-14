@@ -11,6 +11,8 @@ public class PackageDistributionHttpClient : BaseHttpClient, IPackageDistributio
 
 **Component family:** [`BaseHttpClient`](../../families/BaseHttpClient-2.md)
 
+**In the [BaseHttpClient family](../../families/BaseHttpClient-2.md):** provides distribution control endpoints (status, start, stop) and implements [`IPackageDistributionHttpClient`](../Trade360SDK.CustomersApi.Interfaces/IPackageDistributionHttpClient.md) Use it when you need to query or control package distribution
+
 ## Constructors
 
 ### PackageDistributionHttpClient constructor

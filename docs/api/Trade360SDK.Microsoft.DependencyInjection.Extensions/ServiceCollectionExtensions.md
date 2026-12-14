@@ -7,6 +7,28 @@ Namespace: [`Trade360SDK.Microsoft.DependencyInjection.Extensions`](index.md) ·
 public static class ServiceCollectionExtensions
 ```
 
+## Overview
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+Provides extension methods to register Trade360 API clients and related services into an IServiceCollection, applying retry and circuit‑breaker policies for resilience.
+
+**Responsibilities**
+
+- Register HTTP clients for metadata, package distribution, subscription, and snapshot APIs
+- Apply retry and circuit‑breaker policies to each client
+- Configure base address for snapshot clients from Trade360Settings
+- Add transient factories and client implementations
+- Validate required configuration arguments
+
+**Key members**
+
+- `AddTrade360CustomerApiClient`: Registers metadata, package distribution, and subscription HTTP clients and the CustomersApiFactory, using the supplied IConfiguration
+- `AddTrade360InplaySnapshotClient`: Registers the in‑play snapshot HTTP client, configures its BaseAddress from Trade360Settings, and adds a transient implementation
+- `AddTrade360PrematchSnapshotClient`: Registers the prematch snapshot HTTP client, configures its BaseAddress from Trade360Settings, and adds a transient implementation
+
+**Works with:** `IServiceCollection`, `IConfiguration`, [`IMetadataHttpClient`](../Trade360SDK.CustomersApi.Interfaces/IMetadataHttpClient.md), [`MetadataHttpClient`](../Trade360SDK.CustomersApi/MetadataHttpClient.md), [`IPackageDistributionHttpClient`](../Trade360SDK.CustomersApi.Interfaces/IPackageDistributionHttpClient.md), [`PackageDistributionHttpClient`](../Trade360SDK.CustomersApi/PackageDistributionHttpClient.md), [`ISubscriptionHttpClient`](../Trade360SDK.CustomersApi.Interfaces/ISubscriptionHttpClient.md), [`SubscriptionHttpClient`](../Trade360SDK.CustomersApi/SubscriptionHttpClient.md), [`ICustomersApiFactory`](../Trade360SDK.CustomersApi.Interfaces/ICustomersApiFactory.md), [`CustomersApiFactory`](../Trade360SDK.CustomersApi/CustomersApiFactory.md), [`ISnapshotInplayApiClient`](../Trade360SDK.SnapshotApi.Interfaces/ISnapshotInplayApiClient.md), [`SnapshotInplayApiClient`](../Trade360SDK.SnapshotApi/SnapshotInplayApiClient.md), [`ISnapshotPrematchApiClient`](../Trade360SDK.SnapshotApi.Interfaces/ISnapshotPrematchApiClient.md), [`SnapshotPrematchApiClient`](../Trade360SDK.SnapshotApi/SnapshotPrematchApiClient.md), `IOptions<Trade360Settings>`, [`Trade360Settings`](../Trade360SDK.Common.Configuration/Trade360Settings.md)
+
 ## Methods
 
 ### AddTrade360CustomerApiClient

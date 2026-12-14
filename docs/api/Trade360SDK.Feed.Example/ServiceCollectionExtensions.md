@@ -7,6 +7,26 @@ Namespace: [`Trade360SDK.Feed.Example`](index.md) · Project: [Trade360SDK.Feed.
 public static class ServiceCollectionExtensions
 ```
 
+## Overview
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+Provides an extension method to register all Trade360 entity handlers with the DI container, so consumers can add them with a single call.
+
+**Responsibilities**
+
+- Register scoped [`IEntityHandler`](../Trade360SDK.Feed/IEntityHandler-2.md) implementations for in‑play updates
+- Register scoped [`IEntityHandler`](../Trade360SDK.Feed/IEntityHandler-2.md) implementations for outright league updates
+- Register scoped [`IEntityHandler`](../Trade360SDK.Feed/IEntityHandler-2.md) implementations for pre‑match updates
+- Group related handler registrations for readability
+- Return the configured `IServiceCollection` for chaining
+
+**Key members**
+
+- `AddTrade360Handlers`: Extension method that adds all Trade360 handlers to an `IServiceCollection`
+
+**Works with:** `IServiceCollection`, [`IEntityHandler<FixtureMetadataUpdate, InPlay>`](../Trade360SDK.Feed/IEntityHandler-2.md), [`IEntityHandler<HeartbeatUpdate, InPlay>`](../Trade360SDK.Feed/IEntityHandler-2.md), [`IEntityHandler<LivescoreUpdate, InPlay>`](../Trade360SDK.Feed/IEntityHandler-2.md), [`IEntityHandler<KeepAliveUpdate, InPlay>`](../Trade360SDK.Feed/IEntityHandler-2.md), [`IEntityHandler<SettlementUpdate, InPlay>`](../Trade360SDK.Feed/IEntityHandler-2.md), [`IEntityHandler<MarketUpdate, InPlay>`](../Trade360SDK.Feed/IEntityHandler-2.md), [`IEntityHandler<OutrightLeagueMarketUpdate, InPlay>`](../Trade360SDK.Feed/IEntityHandler-2.md), [`IEntityHandler<OutrightLeagueUpdate, InPlay>`](../Trade360SDK.Feed/IEntityHandler-2.md), [`IEntityHandler<OutrightLeagueSettlementUpdate, InPlay>`](../Trade360SDK.Feed/IEntityHandler-2.md), [`IEntityHandler<FixtureMetadataUpdate, PreMatch>`](../Trade360SDK.Feed/IEntityHandler-2.md), `FixtureMetadataUpdateHandlerInplay`, `HeartbeatHandlerInplay`, `LivescoreUpdateHandlerInplay`, `KeepAliveUpdateHandlerInplay`, `SettlementUpdateHandlerInplay`, `FixtureMarketUpdateHandlerInplay`, `OutrightLeagueMarketsUpdateHandlerInplay`, `OutrightLeagueUpdateHandlerInplay`, [`OutrightLeagueSettlementsUpdateHandlerInplay`](../Trade360SDK.Feed.Example.Handlers.Inplay/OutrightLeagueSettlementsUpdateHandlerInplay.md), `FixtureMetadataUpdateHandlerPrematch`
+
 ## Methods
 
 ### AddTrade360Handlers

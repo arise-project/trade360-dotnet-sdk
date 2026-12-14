@@ -11,6 +11,8 @@ public class BaseRequest
 
 **Component family:** [`BaseRequest`](../../families/BaseRequest.md)
 
+**Family contract** ([BaseRequest family](../../families/BaseRequest.md)): `BaseRequest` supplies the authentication (UserName, Password) and package context (PackageId) required for every Customers API call. All request objects inherit it so the client can consistently attach these credentials.
+
 ## Constructors
 
 ### BaseRequest constructor

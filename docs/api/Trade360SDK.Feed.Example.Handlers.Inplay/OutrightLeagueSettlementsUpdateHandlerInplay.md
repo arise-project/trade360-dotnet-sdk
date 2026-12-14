@@ -11,6 +11,8 @@ public class OutrightLeagueSettlementsUpdateHandlerInplay : IEntityHandler<Outri
 
 **Component family:** [`IEntityHandler<T1, T2>`](../../families/IEntityHandler-2.md)
 
+**In the [IEntityHandler&lt;T1, T2&gt; family](../../families/IEntityHandler-2.md):** handles [`OutrightLeagueSettlementUpdate`](../Trade360SDK.Common.Entities.MessageTypes/OutrightLeagueSettlementUpdate.md) for [`InPlay`](../Trade360SDK.Feed.FeedType/InPlay.md) Use it when processing league settlement information during live feed
+
 ## Constructors
 
 ### OutrightLeagueSettlementsUpdateHandlerInplay constructor

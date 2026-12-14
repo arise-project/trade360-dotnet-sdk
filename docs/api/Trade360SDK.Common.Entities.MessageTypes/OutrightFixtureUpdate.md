@@ -11,6 +11,8 @@ public class OutrightFixtureUpdate : MessageUpdate
 
 **Component family:** [`MessageUpdate`](../../families/MessageUpdate.md)
 
+**In the [MessageUpdate family](../../families/MessageUpdate.md):** contains outright data for a single fixture (e.g., winner, scoreline predictions) Use it when you need fixture‑specific outright information
+
 ## Constructors
 
 ### OutrightFixtureUpdate constructor

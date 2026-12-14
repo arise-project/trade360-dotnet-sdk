@@ -11,6 +11,8 @@ public class FixtureMetadataUpdate : MessageUpdate
 
 **Component family:** [`MessageUpdate`](../../families/MessageUpdate.md)
 
+**In the [MessageUpdate family](../../families/MessageUpdate.md):** exposes an `IEnumerable<FixtureEvent>? Events` collection describing fixture‑level changes Use it when you need to receive or process updates about fixture metadata such as added or modified events
+
 ## Constructors
 
 ### FixtureMetadataUpdate constructor

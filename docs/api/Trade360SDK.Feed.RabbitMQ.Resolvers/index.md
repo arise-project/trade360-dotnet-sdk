@@ -7,12 +7,12 @@
 
 | Type | |
 |---|---|
-| [`MessageProcessorContainer<T>`](MessageProcessorContainer-1.md) |  |
-| [`MessageProcessor<T1, T2>`](MessageProcessor-2.md) |  |
+| [`MessageProcessorContainer<T>`](MessageProcessorContainer-1.md) | *AI:* Collects [`IMessageProcessor`](IMessageProcessor.md) implementations for a given flow and provides lookup by the entity key defined in [`Trade360EntityAttribute`](../Trade360SDK.Common.Attributes/Trade360EntityAttribute.md). |
+| [`MessageProcessor<T1, T2>`](MessageProcessor-2.md) | *AI:* Processes incoming RabbitMQ messages by deserializing the payload into a concrete type and delegating handling to an [`IEntityHandler`](../Trade360SDK.Feed/IEntityHandler-2.md) implementation, enabling type‑safe flow processing. |
 
 ## Interfaces
 
 | Type | |
 |---|---|
-| [`IMessageProcessor`](IMessageProcessor.md) |  |
-| [`IMessageProcessorContainer`](IMessageProcessorContainer.md) |  |
+| [`IMessageProcessor`](IMessageProcessor.md) | *AI:* Defines the contract for processing a message of a specific flow and entity type. |
+| [`IMessageProcessorContainer`](IMessageProcessorContainer.md) | *AI:* Provides a way to obtain a message processor for a specific message type. |

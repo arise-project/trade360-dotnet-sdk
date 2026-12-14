@@ -3,6 +3,27 @@
 
 Class [`BaseRequest`](../api/Trade360SDK.SnapshotApi.Entities.Requests/BaseRequest.md) in [Trade360SDK.SnapshotApi](../projects/Trade360SDK.SnapshotApi.md), with 2 types that implement or derive from it.
 
+## How this family works
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+`BaseRequest` defines the common authentication and package context required for any Snapshot API call. The family exists to group request types that share these basics while allowing each variant to expose the specific filters needed for different data domains.
+
+### Variants
+
+| Type | Differs by | Use when |
+|---|---|---|
+| [`BaseOutrightRequest`](../api/Trade360SDK.SnapshotApi.Entities.Requests/BaseOutrightRequest.md) | adds `Tournaments` collection and omits `Leagues`; otherwise shares the same temporal and sport filters as the standard variant. | requesting outright‑type data where tournament identifiers are required instead of league identifiers. |
+| [`BaseStandardRequest`](../api/Trade360SDK.SnapshotApi.Entities.Requests/BaseStandardRequest.md) | adds `Leagues` collection and omits `Tournaments`; otherwise identical to the outright variant. | requesting standard data that is scoped by league identifiers. |
+
+### Adding a variant
+
+Create a new request type by inheriting `BaseRequest` (or one of the existing base variants) and adding the filter collections needed for the new endpoint. No virtual members need overriding; simply expose additional public properties.
+
+**Pitfalls**
+
+- Do not mix `Leagues` and `Tournaments` in the same request; the API expects only the properties defined by the chosen variant.
+
 ```mermaid
 flowchart BT
   t1685["BaseRequest"]

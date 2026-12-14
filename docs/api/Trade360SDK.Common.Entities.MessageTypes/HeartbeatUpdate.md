@@ -11,6 +11,8 @@ public class HeartbeatUpdate : MessageUpdate
 
 **Component family:** [`MessageUpdate`](../../families/MessageUpdate.md)
 
+**In the [MessageUpdate family](../../families/MessageUpdate.md):** contains an `int[] FeedInterrupted` array indicating which feed domains are currently interrupted Use it when you want to monitor feed health; a non‑empty array signals a temporary interruption
+
 ## Constructors
 
 ### HeartbeatUpdate constructor

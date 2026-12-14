@@ -7,4 +7,4 @@
 
 | Type | |
 |---|---|
-| [`SampleService`](SampleService.md) |  |
+| [`SampleService`](SampleService.md) | *AI:* Provides a hosted background service that runs an interactive console menu for accessing the Customers API examples, allowing developers to test API calls during application startup. |

@@ -11,6 +11,8 @@ public class OutrightFixtureMarketUpdate : MessageUpdate
 
 **Component family:** [`MessageUpdate`](../../families/MessageUpdate.md)
 
+**In the [MessageUpdate family](../../families/MessageUpdate.md):** combines fixture‑level outright data with market details via a competition wrapper Use it when you need both outright and market information for a particular fixture
+
 ## Constructors
 
 ### OutrightFixtureMarketUpdate constructor

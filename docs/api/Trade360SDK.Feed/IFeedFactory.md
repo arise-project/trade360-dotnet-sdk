@@ -7,6 +7,24 @@ Namespace: [`Trade360SDK.Feed`](index.md) · Project: [Trade360SDK.Feed](../../p
 public interface IFeedFactory
 ```
 
+## Overview
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+Provides an abstraction for creating [`IFeed`](IFeed.md) instances based on connection settings, SDK settings, and the desired flow type.
+
+**Responsibilities**
+
+- Define the contract for feed creation
+- Hide concrete feed implementation behind an interface
+- Enable dependency injection of different feed factories
+
+**Key members**
+
+- `CreateFeed`: Creates an [`IFeed`](IFeed.md) using the supplied [`RmqConnectionSettings`](../Trade360SDK.Feed.Configuration/RmqConnectionSettings.md), [`Trade360Settings`](../Trade360SDK.Common.Configuration/Trade360Settings.md), and [`FlowType`](../Trade360SDK.Common.Entities.Enums/FlowType.md)
+
+**Works with:** [`IFeed`](IFeed.md), [`RmqConnectionSettings`](../Trade360SDK.Feed.Configuration/RmqConnectionSettings.md), [`Trade360Settings`](../Trade360SDK.Common.Configuration/Trade360Settings.md), [`FlowType`](../Trade360SDK.Common.Entities.Enums/FlowType.md)
+
 **Derived:** [`RabbitMqFeedFactory`](../Trade360SDK.Feed.RabbitMQ/RabbitMqFeedFactory.md)
 
 ## Methods

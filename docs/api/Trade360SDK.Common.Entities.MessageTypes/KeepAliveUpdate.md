@@ -11,6 +11,8 @@ public class KeepAliveUpdate : MessageUpdate
 
 **Component family:** [`MessageUpdate`](../../families/MessageUpdate.md)
 
+**In the [MessageUpdate family](../../families/MessageUpdate.md):** has no additional members; it is a lightweight ping used to keep the connection alive Use it when the server sends periodic keep‑alive frames that should be ignored by business logic
+
 ## Constructors
 
 ### KeepAliveUpdate constructor

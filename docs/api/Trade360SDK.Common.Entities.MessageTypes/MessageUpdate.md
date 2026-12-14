@@ -11,6 +11,8 @@ public class MessageUpdate
 
 **Component family:** [`MessageUpdate`](../../families/MessageUpdate.md)
 
+**Family contract** ([MessageUpdate family](../../families/MessageUpdate.md)): The [`MessageUpdate`](MessageUpdate.md) class is a marker base for all real‑time feed messages. It provides a common type so that consumers can handle any update via polymorphism without needing to know the concrete shape.
+
 ## Constructors
 
 ### MessageUpdate constructor

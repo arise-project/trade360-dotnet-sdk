@@ -11,6 +11,8 @@ public class OutrightLeagueMarketUpdate : MessageUpdate
 
 **Component family:** [`MessageUpdate`](../../families/MessageUpdate.md)
 
+**In the [MessageUpdate family](../../families/MessageUpdate.md):** contains a [`Competition`](../Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/Competition.md) wrapper of type [`OutrightLeagueCompetitionWrapper<OutrightLeagueMarketEvent>`](../Trade360SDK.Common.Entities.OutrightLeague/OutrightLeagueCompetitionWrapper-1.md) and a helper `GetNextFixtureStartTime()` Use it when you need league‑level market information together with the next fixture start time
+
 ## Constructors
 
 ### OutrightLeagueMarketUpdate constructor

@@ -8,5 +8,5 @@
 | Type | |
 |---|---|
 | [`IEntityHandler<T1, T2>`](IEntityHandler-2.md) |  |
-| [`IFeed`](IFeed.md) |  |
-| [`IFeedFactory`](IFeedFactory.md) |  |
+| [`IFeed`](IFeed.md) | *AI:* Represents a feed that can be started or stopped and releases resources when disposed. |
+| [`IFeedFactory`](IFeedFactory.md) | *AI:* Provides an abstraction for creating [`IFeed`](IFeed.md) instances based on connection settings, SDK settings, and the desired flow type. |

@@ -11,6 +11,8 @@ public class OutrightLeagueSettlementUpdate : MessageUpdate
 
 **Component family:** [`MessageUpdate`](../../families/MessageUpdate.md)
 
+**In the [MessageUpdate family](../../families/MessageUpdate.md):** carries settlement results for outright league bets Use it when you need to process the final settlement of league‑wide bets
+
 ## Constructors
 
 ### OutrightLeagueSettlementUpdate constructor

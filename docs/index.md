@@ -3,7 +3,33 @@
 
 Documentation of [lsportsltd/trade360-dotnet-sdk](https://github.com/lsportsltd/trade360-dotnet-sdk) at commit [`6bb23bf94f9a`](https://github.com/lsportsltd/trade360-dotnet-sdk/tree/6bb23bf94f9a5700412f835929ef0bf5d886bd2f) (branch `main`).
 
-> **Coverage:** generated from the code itself (types, members, XML docs, project and inheritance graphs). AI-written explanations are not included in this run.
+> **Coverage:** generated from the code itself (types, members, XML docs, project and inheritance graphs). AI explanations: all 48 written.
+
+## Overview
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+Provides a .NET SDK for LSports Trade360 that streams real‑time market data via RabbitMQ and retrieves snapshot or metadata via REST APIs. It offers strongly‑typed models, feed infrastructure, and client helpers for building trading or analytics applications.
+
+### Key concepts
+
+- **Trade360SDK.Common**: Contains shared data contracts ([`PackageCredentials`](api/Trade360SDK.Common.Configuration/PackageCredentials.md), [`MessageHeader`](api/Trade360SDK.Common.Models/MessageHeader.md), [`Trade360Settings`](api/Trade360SDK.Common.Configuration/Trade360Settings.md), [`MarketEvent`](api/Trade360SDK.Common.Entities.Markets/MarketEvent.md), [`Bet`](api/Trade360SDK.Common.Entities.Markets/Bet.md)) and configuration objects such as [`RmqConnectionSettings`](api/Trade360SDK.Feed.Configuration/RmqConnectionSettings.md) used across all SDK libraries.
+- **Trade360SDK.Feed**: Defines the core feed pipeline with [`IEntityHandler<T1,T2>`](api/Trade360SDK.Feed/IEntityHandler-2.md) and [`IFlow`](api/Trade360SDK.Feed.FeedType/IFlow.md) for routing and deserialization of RabbitMQ messages.
+- **Trade360SDK.Feed.RabbitMQ**: Implements the RabbitMQ client used by `Trade360SDK.Feed` to publish and consume market data streams.
+- **Trade360SDK.SnapshotApi**: Provides typed HTTP clients and request DTOs ([`GetFixturesRequestDto`](api/Trade360SDK.SnapshotApi.Entities.Requests/GetFixturesRequestDto.md), [`GetLivescoreRequestDto`](api/Trade360SDK.SnapshotApi.Entities.Requests/GetLivescoreRequestDto.md), etc.) to request consistent pre‑match, in‑play, and outright snapshots.
+- **Trade360SDK.CustomersApi**: Offers data contracts and an HTTP client for customer‑specific metadata, translations, locations, competitions, leagues, markets, venues, and fixture subscriptions.
+- **Trade360SDK.Microsoft.DependencyInjection**: Adds extension methods that register SDK services into an `IServiceCollection` for easy DI configuration.
+- **Trade360SDK.Feed.Example**: Runnable console app that configures DI, connects to RabbitMQ, and demonstrates handling of [`OutrightLeagueSettlementUpdate`](api/Trade360SDK.Common.Entities.MessageTypes/OutrightLeagueSettlementUpdate.md) events.
+- **Trade360SDK.SnapshotApi.Example**: Console host showing how to call snapshot endpoints using the `Trade360SDK.SnapshotApi` clients.
+- **Trade360SDK.CustomersApi.Example**: Background service example implementing `IHostedService` to interact with the Customers API in a .NET 6 host.
+
+### How it fits together
+
+`Trade360SDK.Common` supplies the base models for all other libraries. `Trade360SDK.Feed` builds on those models and relies on `Trade360SDK.Feed.RabbitMQ` for broker connectivity. Both `Trade360SDK.SnapshotApi` and `Trade360SDK.CustomersApi` depend on `Trade360SDK.Common` for request/response contracts and expose REST clients. `Trade360SDK.Microsoft.DependencyInjection` wires all services into an `IServiceCollection`, and the three example projects reference the appropriate libraries to illustrate end‑to‑end usage.
+
+### Where to start
+
+Run `Trade360SDK.Feed.Example` to see live feed processing, then explore `Trade360SDK.SnapshotApi.Example` and `Trade360SDK.CustomersApi.Example` for REST calls. Configure the SDK via [`Trade360Settings`](api/Trade360SDK.Common.Configuration/Trade360Settings.md) and [`RmqConnectionSettings`](api/Trade360SDK.Feed.Configuration/RmqConnectionSettings.md) from `Trade360SDK.Common`.
 
 ## About
 
@@ -61,7 +87,3 @@ This SDK serves as the primary integration point for Trade360 customers, enablin
 | [`BaseBet`](families/BaseBet.md) | 2 | Trade360SDK.Common |  |
 | [`IFlow`](families/IFlow.md) | 2 | Trade360SDK.Feed |  |
 | [`BaseRequest`](families/BaseRequest-2.md) | 2 | Trade360SDK.SnapshotApi |  |
-
-## Not written yet
-
-These requested sections are written by AI and did not fit in this run: features. Run the documentation again to continue.

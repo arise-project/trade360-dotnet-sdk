@@ -3,6 +3,42 @@
 
 Class [`MessageUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/MessageUpdate.md) in [Trade360SDK.Common](../projects/Trade360SDK.Common.md), with 13 types that implement or derive from it.
 
+## How this family works
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+The [`MessageUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/MessageUpdate.md) class is a marker base for all real‑time feed messages. It provides a common type so that consumers can handle any update via polymorphism without needing to know the concrete shape.
+
+### Variants
+
+| Type | Differs by | Use when |
+|---|---|---|
+| [`FixtureMetadataUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/FixtureMetadataUpdate.md) | exposes an `IEnumerable<FixtureEvent>? Events` collection describing fixture‑level changes | you need to receive or process updates about fixture metadata such as added or modified events |
+| [`HeartbeatUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/HeartbeatUpdate.md) | contains an `int[] FeedInterrupted` array indicating which feed domains are currently interrupted | you want to monitor feed health; a non‑empty array signals a temporary interruption |
+| [`KeepAliveUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/KeepAliveUpdate.md) | has no additional members; it is a lightweight ping used to keep the connection alive | the server sends periodic keep‑alive frames that should be ignored by business logic |
+| [`LivescoreUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/LivescoreUpdate.md) | carries live scoring data (source not shown but typically includes scores, periods, timestamps) | you need the most recent score information for an ongoing match |
+| [`MarketUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/MarketUpdate.md) | holds market‑specific data such as odds, selections, and market status (details not shown) | you need to react to changes in betting markets for a fixture |
+| [`OutrightLeagueMarketUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/OutrightLeagueMarketUpdate.md) | contains a [`Competition`](../api/Trade360SDK.CustomersApi.Entities.MetadataApi.Responses/Competition.md) wrapper of type [`OutrightLeagueCompetitionWrapper<OutrightLeagueMarketEvent>`](../api/Trade360SDK.Common.Entities.OutrightLeague/OutrightLeagueCompetitionWrapper-1.md) and a helper `GetNextFixtureStartTime()` | you need league‑level market information together with the next fixture start time |
+| [`OutrightLeagueUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/OutrightLeagueUpdate.md) | provides league‑level outright data (e.g., standings, points) without market details | you need overall league outright information rather than market‑specific events |
+| [`OutrightLeagueSettlementUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/OutrightLeagueSettlementUpdate.md) | carries settlement results for outright league bets | you need to process the final settlement of league‑wide bets |
+| [`OutrightFixtureUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/OutrightFixtureUpdate.md) | contains outright data for a single fixture (e.g., winner, scoreline predictions) | you need fixture‑specific outright information |
+| [`OutrightFixtureMarketUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/OutrightFixtureMarketUpdate.md) | combines fixture‑level outright data with market details via a competition wrapper | you need both outright and market information for a particular fixture |
+| [`OutrightScoreUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/OutrightScoreUpdate.md) | delivers score updates that affect outright calculations (e.g., final scores for settlement) | you need score changes that impact outright bet outcomes |
+| [`OutrightSettlementsUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/OutrightSettlementsUpdate.md) | aggregates multiple outright settlement records in one message | you receive batch settlement information for several outright bets |
+| [`SettlementUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/SettlementUpdate.md) | provides settlement details for standard (non‑outright) bets | you need to apply the final result of a regular market bet |
+
+### Adding a variant
+
+Create a new concrete class that inherits from [`MessageUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/MessageUpdate.md). No methods need to be overridden because the base class has no behavior.
+
+### Creating and registering
+
+The SDK registers each concrete [`MessageUpdate`](../api/Trade360SDK.Common.Entities.MessageTypes/MessageUpdate.md) type with the DI container via reflection (e.g., services.AddTransient&lt;MessageUpdate, HeartbeatUpdate&gt;() or similar).
+
+**Pitfalls**
+
+- All variants are empty marker types; forgetting to add required properties will make the message unusable.
+
 ```mermaid
 flowchart BT
   t784["MessageUpdate"]

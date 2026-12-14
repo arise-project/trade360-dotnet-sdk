@@ -7,6 +7,27 @@ Namespace: [`Trade360SDK.SnapshotApi.Example`](index.md) · Project: [Trade360SD
 public class SampleService : IHostedService
 ```
 
+## Overview
+
+*Written by AI from the code at this commit. Check important details against the source.*
+
+Provides a hosted background service that runs an interactive console menu to fetch snapshot data using the in‑play and prematch APIs.
+
+**Responsibilities**
+
+- Display a menu and read user input in a loop
+- Delegate menu actions to `HandleMenuChoice`
+- Log errors that occur during data retrieval
+- Log a message when the service stops
+
+**Key members**
+
+- `StartAsync`: Runs the menu loop, processes choices, and catches exceptions
+- `StopAsync`: Writes a stop log entry and completes the shutdown task
+- `SampleService`: Constructor injects `ILogger<SampleService>`, [`ISnapshotInplayApiClient`](../Trade360SDK.SnapshotApi.Interfaces/ISnapshotInplayApiClient.md), and [`ISnapshotPrematchApiClient`](../Trade360SDK.SnapshotApi.Interfaces/ISnapshotPrematchApiClient.md)
+
+**Works with:** `ILogger<SampleService>`, [`ISnapshotInplayApiClient`](../Trade360SDK.SnapshotApi.Interfaces/ISnapshotInplayApiClient.md), [`ISnapshotPrematchApiClient`](../Trade360SDK.SnapshotApi.Interfaces/ISnapshotPrematchApiClient.md)
+
 ## Constructors
 
 ### SampleService constructor

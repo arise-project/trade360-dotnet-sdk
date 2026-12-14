@@ -11,6 +11,8 @@ public class GetMarketsRequest : BaseMetadataRequest
 
 **Component family:** [`BaseRequest`](../../families/BaseRequest.md), [`BaseMetadataRequest`](../../families/BaseMetadataRequest.md)
 
+**In the [BaseMetadataRequest family](../../families/BaseMetadataRequest.md):** adds collections for `SportIds`, `LocationIds`, `LeagueIds`, `MarketIds`, a nullable `IsSettleable`, and a required [`MarketType`](../Trade360SDK.Common.Entities.Enums/MarketType.md) enum; also repeats `LanguageId` for clarity. Use it when query market definitions with detailed filtering on sport, location, league, market identifiers, settleability, or market type.
+
 ## Constructors
 
 ### GetMarketsRequest constructor
